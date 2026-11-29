@@ -1,0 +1,4738 @@
+[
+  {
+    "term": "aai",
+    "category": "pantry"
+  },
+  {
+    "term": "abalone",
+    "category": "pantry"
+  },
+  {
+    "term": "abbamele",
+    "category": "pantry"
+  },
+  {
+    "term": "absinthe",
+    "category": "pantry"
+  },
+  {
+    "term": "accent",
+    "category": "pantry"
+  },
+  {
+    "term": "accompaniment",
+    "category": "pantry"
+  },
+  {
+    "term": "achiote",
+    "category": "pantry"
+  },
+  {
+    "term": "ackee",
+    "category": "pantry"
+  },
+  {
+    "term": "adobo",
+    "category": "pantry"
+  },
+  {
+    "term": "agar",
+    "category": "pantry"
+  },
+  {
+    "term": "ahi",
+    "category": "pantry"
+  },
+  {
+    "term": "aioli",
+    "category": "condiment"
+  },
+  {
+    "term": "ajinomoto",
+    "category": "pantry"
+  },
+  {
+    "term": "ajwain",
+    "category": "pantry"
+  },
+  {
+    "term": "albacore",
+    "category": "pantry"
+  },
+  {
+    "term": "alcohol",
+    "category": "pantry"
+  },
+  {
+    "term": "ale",
+    "category": "pantry"
+  },
+  {
+    "term": "aleppo",
+    "category": "pantry"
+  },
+  {
+    "term": "allspice",
+    "category": "spice"
+  },
+  {
+    "term": "almond",
+    "category": "pantry"
+  },
+  {
+    "term": "alum",
+    "category": "pantry"
+  },
+  {
+    "term": "amaranth",
+    "category": "pantry"
+  },
+  {
+    "term": "amaretti",
+    "category": "pantry"
+  },
+  {
+    "term": "amaretto",
+    "category": "pantry"
+  },
+  {
+    "term": "amba",
+    "category": "pantry"
+  },
+  {
+    "term": "amber",
+    "category": "pantry"
+  },
+  {
+    "term": "amchur",
+    "category": "pantry"
+  },
+  {
+    "term": "america",
+    "category": "pantry"
+  },
+  {
+    "term": "ampalaya",
+    "category": "pantry"
+  },
+  {
+    "term": "ancho",
+    "category": "pantry"
+  },
+  {
+    "term": "anchovy",
+    "category": "pantry"
+  },
+  {
+    "term": "angu",
+    "category": "pantry"
+  },
+  {
+    "term": "anise",
+    "category": "spice"
+  },
+  {
+    "term": "anisette",
+    "category": "pantry"
+  },
+  {
+    "term": "annatto",
+    "category": "pantry"
+  },
+  {
+    "term": "any",
+    "category": "pantry"
+  },
+  {
+    "term": "aonori",
+    "category": "pantry"
+  },
+  {
+    "term": "apple",
+    "category": "pantry"
+  },
+  {
+    "term": "applesauce",
+    "category": "pantry"
+  },
+  {
+    "term": "apricot",
+    "category": "pantry"
+  },
+  {
+    "term": "aquavit",
+    "category": "pantry"
+  },
+  {
+    "term": "arak",
+    "category": "pantry"
+  },
+  {
+    "term": "arame",
+    "category": "pantry"
+  },
+  {
+    "term": "arhar",
+    "category": "pantry"
+  },
+  {
+    "term": "armagnac",
+    "category": "pantry"
+  },
+  {
+    "term": "arrowroot",
+    "category": "pantry"
+  },
+  {
+    "term": "artichoke",
+    "category": "pantry"
+  },
+  {
+    "term": "arugula",
+    "category": "pantry"
+  },
+  {
+    "term": "asadero",
+    "category": "pantry"
+  },
+  {
+    "term": "asafetida",
+    "category": "pantry"
+  },
+  {
+    "term": "asafoetida",
+    "category": "pantry"
+  },
+  {
+    "term": "asiago",
+    "category": "pantry"
+  },
+  {
+    "term": "asian",
+    "category": "pantry"
+  },
+  {
+    "term": "asparagus",
+    "category": "pantry"
+  },
+  {
+    "term": "aspic",
+    "category": "pantry"
+  },
+  {
+    "term": "assam",
+    "category": "pantry"
+  },
+  {
+    "term": "atta",
+    "category": "pantry"
+  },
+  {
+    "term": "avocado",
+    "category": "produce"
+  },
+  {
+    "term": "bacardi",
+    "category": "pantry"
+  },
+  {
+    "term": "bacon",
+    "category": "meat"
+  },
+  {
+    "term": "bagel",
+    "category": "pantry"
+  },
+  {
+    "term": "baguette",
+    "category": "pantry"
+  },
+  {
+    "term": "balm",
+    "category": "pantry"
+  },
+  {
+    "term": "banana",
+    "category": "produce"
+  },
+  {
+    "term": "bananas foster",
+    "category": "pantry"
+  },
+  {
+    "term": "banger",
+    "category": "pantry"
+  },
+  {
+    "term": "barbecue",
+    "category": "sauce"
+  },
+  {
+    "term": "barilla",
+    "category": "pantry"
+  },
+  {
+    "term": "barley",
+    "category": "grain"
+  },
+  {
+    "term": "barolo",
+    "category": "pantry"
+  },
+  {
+    "term": "bas",
+    "category": "pantry"
+  },
+  {
+    "term": "base",
+    "category": "pantry"
+  },
+  {
+    "term": "basil",
+    "category": "herb"
+  },
+  {
+    "term": "basmati",
+    "category": "pantry"
+  },
+  {
+    "term": "baton",
+    "category": "pantry"
+  },
+  {
+    "term": "batter",
+    "category": "pantry"
+  },
+  {
+    "term": "bean",
+    "category": "produce"
+  },
+  {
+    "term": "beansprout",
+    "category": "pantry"
+  },
+  {
+    "term": "bear",
+    "category": "pantry"
+  },
+  {
+    "term": "beaujolai",
+    "category": "pantry"
+  },
+  {
+    "term": "bechamel",
+    "category": "pantry"
+  },
+  {
+    "term": "beef",
+    "category": "meat"
+  },
+  {
+    "term": "beer",
+    "category": "beverage"
+  },
+  {
+    "term": "beet",
+    "category": "pantry"
+  },
+  {
+    "term": "belacan",
+    "category": "pantry"
+  },
+  {
+    "term": "berry",
+    "category": "sweet"
+  },
+  {
+    "term": "bhaji",
+    "category": "pantry"
+  },
+  {
+    "term": "bhindi",
+    "category": "pantry"
+  },
+  {
+    "term": "biga",
+    "category": "pantry"
+  },
+  {
+    "term": "bigoli",
+    "category": "pantry"
+  },
+  {
+    "term": "bihon",
+    "category": "pantry"
+  },
+  {
+    "term": "biscotti",
+    "category": "pantry"
+  },
+  {
+    "term": "biscuit",
+    "category": "dish"
+  },
+  {
+    "term": "bisquick",
+    "category": "pantry"
+  },
+  {
+    "term": "bitter",
+    "category": "pantry"
+  },
+  {
+    "term": "blacan",
+    "category": "pantry"
+  },
+  {
+    "term": "black pepper",
+    "category": "produce"
+  },
+  {
+    "term": "blackberry",
+    "category": "sweet"
+  },
+  {
+    "term": "blood",
+    "category": "pantry"
+  },
+  {
+    "term": "blueberry",
+    "category": "sweet"
+  },
+  {
+    "term": "boar",
+    "category": "pantry"
+  },
+  {
+    "term": "bocconcini",
+    "category": "pantry"
+  },
+  {
+    "term": "bolillo",
+    "category": "pantry"
+  },
+  {
+    "term": "bologna",
+    "category": "pantry"
+  },
+  {
+    "term": "bonito",
+    "category": "pantry"
+  },
+  {
+    "term": "boquerone",
+    "category": "pantry"
+  },
+  {
+    "term": "borage",
+    "category": "pantry"
+  },
+  {
+    "term": "borlotti",
+    "category": "pantry"
+  },
+  {
+    "term": "boudin",
+    "category": "pantry"
+  },
+  {
+    "term": "bouillon",
+    "category": "pantry"
+  },
+  {
+    "term": "bouquet",
+    "category": "pantry"
+  },
+  {
+    "term": "boursin",
+    "category": "pantry"
+  },
+  {
+    "term": "bow",
+    "category": "pantry"
+  },
+  {
+    "term": "boysenberry",
+    "category": "pantry"
+  },
+  {
+    "term": "brandy",
+    "category": "pantry"
+  },
+  {
+    "term": "branzino",
+    "category": "pantry"
+  },
+  {
+    "term": "brat",
+    "category": "pantry"
+  },
+  {
+    "term": "bratwurst",
+    "category": "meat"
+  },
+  {
+    "term": "bread",
+    "category": "grain"
+  },
+  {
+    "term": "breadfruit",
+    "category": "pantry"
+  },
+  {
+    "term": "breadstick",
+    "category": "pantry"
+  },
+  {
+    "term": "breast",
+    "category": "pantry"
+  },
+  {
+    "term": "bresaola",
+    "category": "pantry"
+  },
+  {
+    "term": "brill",
+    "category": "pantry"
+  },
+  {
+    "term": "brine",
+    "category": "pantry"
+  },
+  {
+    "term": "brioche",
+    "category": "pantry"
+  },
+  {
+    "term": "brisket",
+    "category": "pantry"
+  },
+  {
+    "term": "broccoli",
+    "category": "produce"
+  },
+  {
+    "term": "broccolini",
+    "category": "produce"
+  },
+  {
+    "term": "broiler",
+    "category": "pantry"
+  },
+  {
+    "term": "broiler-fryer",
+    "category": "pantry"
+  },
+  {
+    "term": "broth",
+    "category": "pantry"
+  },
+  {
+    "term": "brownie",
+    "category": "pantry"
+  },
+  {
+    "term": "browning",
+    "category": "pantry"
+  },
+  {
+    "term": "btarde",
+    "category": "pantry"
+  },
+  {
+    "term": "bucatini",
+    "category": "pantry"
+  },
+  {
+    "term": "buckwheat",
+    "category": "pantry"
+  },
+  {
+    "term": "budweiser",
+    "category": "pantry"
+  },
+  {
+    "term": "buffalo",
+    "category": "pantry"
+  },
+  {
+    "term": "bulb",
+    "category": "pantry"
+  },
+  {
+    "term": "bulgur",
+    "category": "pantry"
+  },
+  {
+    "term": "bun",
+    "category": "pantry"
+  },
+  {
+    "term": "burdock",
+    "category": "pantry"
+  },
+  {
+    "term": "burger",
+    "category": "dish"
+  },
+  {
+    "term": "burgundy",
+    "category": "pantry"
+  },
+  {
+    "term": "burrata",
+    "category": "pantry"
+  },
+  {
+    "term": "butter",
+    "category": "dairy"
+  },
+  {
+    "term": "buttermilk",
+    "category": "dairy"
+  },
+  {
+    "term": "butternut",
+    "category": "pantry"
+  },
+  {
+    "term": "cabbage",
+    "category": "produce"
+  },
+  {
+    "term": "cabernet",
+    "category": "pantry"
+  },
+  {
+    "term": "cabrale",
+    "category": "pantry"
+  },
+  {
+    "term": "cachaca",
+    "category": "beverage"
+  },
+  {
+    "term": "caciocavallo",
+    "category": "pantry"
+  },
+  {
+    "term": "cactu",
+    "category": "pantry"
+  },
+  {
+    "term": "cajeta",
+    "category": "pantry"
+  },
+  {
+    "term": "cake",
+    "category": "pantry"
+  },
+  {
+    "term": "calabash",
+    "category": "pantry"
+  },
+  {
+    "term": "calabaza",
+    "category": "pantry"
+  },
+  {
+    "term": "calamansi",
+    "category": "pantry"
+  },
+  {
+    "term": "calamari",
+    "category": "pantry"
+  },
+  {
+    "term": "callaloo",
+    "category": "pantry"
+  },
+  {
+    "term": "calvado",
+    "category": "pantry"
+  },
+  {
+    "term": "camembert",
+    "category": "pantry"
+  },
+  {
+    "term": "campanelle",
+    "category": "pantry"
+  },
+  {
+    "term": "campari",
+    "category": "pantry"
+  },
+  {
+    "term": "candlenut",
+    "category": "pantry"
+  },
+  {
+    "term": "candy",
+    "category": "pantry"
+  },
+  {
+    "term": "canela",
+    "category": "pantry"
+  },
+  {
+    "term": "cannelloni",
+    "category": "pantry"
+  },
+  {
+    "term": "canola",
+    "category": "pantry"
+  },
+  {
+    "term": "cantal",
+    "category": "pantry"
+  },
+  {
+    "term": "cantaloupe",
+    "category": "pantry"
+  },
+  {
+    "term": "capellini",
+    "category": "pantry"
+  },
+  {
+    "term": "caper",
+    "category": "pantry"
+  },
+  {
+    "term": "capicola",
+    "category": "pantry"
+  },
+  {
+    "term": "capocollo",
+    "category": "pantry"
+  },
+  {
+    "term": "capon",
+    "category": "pantry"
+  },
+  {
+    "term": "caponata",
+    "category": "pantry"
+  },
+  {
+    "term": "cappuccino",
+    "category": "pantry"
+  },
+  {
+    "term": "capsicum",
+    "category": "pantry"
+  },
+  {
+    "term": "carambola",
+    "category": "pantry"
+  },
+  {
+    "term": "caramel",
+    "category": "pantry"
+  },
+  {
+    "term": "caraway",
+    "category": "pantry"
+  },
+  {
+    "term": "cardamom",
+    "category": "spice"
+  },
+  {
+    "term": "cardamon",
+    "category": "pantry"
+  },
+  {
+    "term": "cardoon",
+    "category": "pantry"
+  },
+  {
+    "term": "carnation",
+    "category": "pantry"
+  },
+  {
+    "term": "carnita",
+    "category": "pantry"
+  },
+  {
+    "term": "carp",
+    "category": "pantry"
+  },
+  {
+    "term": "carpaccio",
+    "category": "pantry"
+  },
+  {
+    "term": "carrot",
+    "category": "produce"
+  },
+  {
+    "term": "casing",
+    "category": "pantry"
+  },
+  {
+    "term": "cassava",
+    "category": "pantry"
+  },
+  {
+    "term": "castellane",
+    "category": "pantry"
+  },
+  {
+    "term": "caster",
+    "category": "pantry"
+  },
+  {
+    "term": "catfish",
+    "category": "seafood"
+  },
+  {
+    "term": "catsup",
+    "category": "pantry"
+  },
+  {
+    "term": "cauliflower",
+    "category": "produce"
+  },
+  {
+    "term": "caulifloweret",
+    "category": "pantry"
+  },
+  {
+    "term": "cava",
+    "category": "pantry"
+  },
+  {
+    "term": "cavatappi",
+    "category": "pantry"
+  },
+  {
+    "term": "cavatelli",
+    "category": "pantry"
+  },
+  {
+    "term": "caviar",
+    "category": "pantry"
+  },
+  {
+    "term": "cayenne",
+    "category": "spice"
+  },
+  {
+    "term": "celery",
+    "category": "produce"
+  },
+  {
+    "term": "cereal",
+    "category": "grain"
+  },
+  {
+    "term": "challa",
+    "category": "pantry"
+  },
+  {
+    "term": "chambord",
+    "category": "pantry"
+  },
+  {
+    "term": "champagne",
+    "category": "pantry"
+  },
+  {
+    "term": "chanterelle",
+    "category": "pantry"
+  },
+  {
+    "term": "char",
+    "category": "pantry"
+  },
+  {
+    "term": "chard",
+    "category": "pantry"
+  },
+  {
+    "term": "chardonnay",
+    "category": "pantry"
+  },
+  {
+    "term": "chateaubriand",
+    "category": "pantry"
+  },
+  {
+    "term": "chayote",
+    "category": "pantry"
+  },
+  {
+    "term": "cheese",
+    "category": "dairy"
+  },
+  {
+    "term": "chenpi",
+    "category": "pantry"
+  },
+  {
+    "term": "cherry",
+    "category": "sweet"
+  },
+  {
+    "term": "chervil",
+    "category": "pantry"
+  },
+  {
+    "term": "chestnut",
+    "category": "produce"
+  },
+  {
+    "term": "chianti",
+    "category": "pantry"
+  },
+  {
+    "term": "chicharron",
+    "category": "pantry"
+  },
+  {
+    "term": "chicken",
+    "category": "meat"
+  },
+  {
+    "term": "chickpea",
+    "category": "pantry"
+  },
+  {
+    "term": "chicory",
+    "category": "pantry"
+  },
+  {
+    "term": "chiffonade",
+    "category": "pantry"
+  },
+  {
+    "term": "chile",
+    "category": "spice"
+  },
+  {
+    "term": "chili",
+    "category": "spice"
+  },
+  {
+    "term": "chilly",
+    "category": "spice"
+  },
+  {
+    "term": "chimichurri",
+    "category": "pantry"
+  },
+  {
+    "term": "chioggia",
+    "category": "pantry"
+  },
+  {
+    "term": "chip",
+    "category": "pantry"
+  },
+  {
+    "term": "chipotle",
+    "category": "spice"
+  },
+  {
+    "term": "chitterling",
+    "category": "pantry"
+  },
+  {
+    "term": "chive",
+    "category": "herb"
+  },
+  {
+    "term": "cho-cho",
+    "category": "pantry"
+  },
+  {
+    "term": "chocolate",
+    "category": "sweet"
+  },
+  {
+    "term": "chopmeat",
+    "category": "pantry"
+  },
+  {
+    "term": "chorizo",
+    "category": "meat"
+  },
+  {
+    "term": "chourico",
+    "category": "pantry"
+  },
+  {
+    "term": "chowchow",
+    "category": "pantry"
+  },
+  {
+    "term": "chrysanthemum",
+    "category": "pantry"
+  },
+  {
+    "term": "chuck",
+    "category": "meat"
+  },
+  {
+    "term": "chunky",
+    "category": "pantry"
+  },
+  {
+    "term": "chutney",
+    "category": "condiment"
+  },
+  {
+    "term": "chvre",
+    "category": "pantry"
+  },
+  {
+    "term": "ciabatta",
+    "category": "grain"
+  },
+  {
+    "term": "cider",
+    "category": "pantry"
+  },
+  {
+    "term": "cilantro",
+    "category": "herb"
+  },
+  {
+    "term": "cinnamon",
+    "category": "spice"
+  },
+  {
+    "term": "cipollini",
+    "category": "pantry"
+  },
+  {
+    "term": "citron",
+    "category": "pantry"
+  },
+  {
+    "term": "citru",
+    "category": "pantry"
+  },
+  {
+    "term": "clam",
+    "category": "seafood"
+  },
+  {
+    "term": "claw",
+    "category": "pantry"
+  },
+  {
+    "term": "clementine",
+    "category": "pantry"
+  },
+  {
+    "term": "clove",
+    "category": "spice"
+  },
+  {
+    "term": "coca-cola",
+    "category": "pantry"
+  },
+  {
+    "term": "cockle",
+    "category": "pantry"
+  },
+  {
+    "term": "coco",
+    "category": "pantry"
+  },
+  {
+    "term": "cocoa",
+    "category": "pantry"
+  },
+  {
+    "term": "coconut",
+    "category": "sweet"
+  },
+  {
+    "term": "cod",
+    "category": "seafood"
+  },
+  {
+    "term": "codfish",
+    "category": "pantry"
+  },
+  {
+    "term": "coffee",
+    "category": "pantry"
+  },
+  {
+    "term": "cognac",
+    "category": "pantry"
+  },
+  {
+    "term": "cointreau",
+    "category": "pantry"
+  },
+  {
+    "term": "coke",
+    "category": "pantry"
+  },
+  {
+    "term": "cola",
+    "category": "pantry"
+  },
+  {
+    "term": "coleslaw",
+    "category": "dish"
+  },
+  {
+    "term": "collard",
+    "category": "pantry"
+  },
+  {
+    "term": "comino",
+    "category": "pantry"
+  },
+  {
+    "term": "compote",
+    "category": "pantry"
+  },
+  {
+    "term": "conch",
+    "category": "pantry"
+  },
+  {
+    "term": "conchiglie",
+    "category": "pantry"
+  },
+  {
+    "term": "condiment",
+    "category": "pantry"
+  },
+  {
+    "term": "cone",
+    "category": "pantry"
+  },
+  {
+    "term": "confit",
+    "category": "pantry"
+  },
+  {
+    "term": "cookie",
+    "category": "pantry"
+  },
+  {
+    "term": "coriander",
+    "category": "herb"
+  },
+  {
+    "term": "corn",
+    "category": "produce"
+  },
+  {
+    "term": "corn-on-the cob",
+    "category": "produce"
+  },
+  {
+    "term": "cornbread",
+    "category": "pantry"
+  },
+  {
+    "term": "cornflake",
+    "category": "pantry"
+  },
+  {
+    "term": "cornflour",
+    "category": "grain"
+  },
+  {
+    "term": "cornichon",
+    "category": "pantry"
+  },
+  {
+    "term": "cornmeal",
+    "category": "grain"
+  },
+  {
+    "term": "cotija",
+    "category": "pantry"
+  },
+  {
+    "term": "couli",
+    "category": "pantry"
+  },
+  {
+    "term": "couscous",
+    "category": "grain"
+  },
+  {
+    "term": "crab",
+    "category": "pantry"
+  },
+  {
+    "term": "crabapple",
+    "category": "pantry"
+  },
+  {
+    "term": "crabmeat",
+    "category": "seafood"
+  },
+  {
+    "term": "cracker",
+    "category": "pantry"
+  },
+  {
+    "term": "cranberry",
+    "category": "pantry"
+  },
+  {
+    "term": "crawfish",
+    "category": "seafood"
+  },
+  {
+    "term": "crayfish",
+    "category": "pantry"
+  },
+  {
+    "term": "cream",
+    "category": "dairy"
+  },
+  {
+    "term": "crema",
+    "category": "dairy"
+  },
+  {
+    "term": "cremini",
+    "category": "pantry"
+  },
+  {
+    "term": "crepe",
+    "category": "pantry"
+  },
+  {
+    "term": "cres",
+    "category": "pantry"
+  },
+  {
+    "term": "crisco",
+    "category": "pantry"
+  },
+  {
+    "term": "crisp",
+    "category": "pantry"
+  },
+  {
+    "term": "croissant",
+    "category": "pantry"
+  },
+  {
+    "term": "crosswise",
+    "category": "pantry"
+  },
+  {
+    "term": "crostini",
+    "category": "pantry"
+  },
+  {
+    "term": "crouton",
+    "category": "pantry"
+  },
+  {
+    "term": "crumb",
+    "category": "sweet"
+  },
+  {
+    "term": "crumble",
+    "category": "pantry"
+  },
+  {
+    "term": "crumpet",
+    "category": "pantry"
+  },
+  {
+    "term": "crunch",
+    "category": "pantry"
+  },
+  {
+    "term": "crust",
+    "category": "pantry"
+  },
+  {
+    "term": "cucumber",
+    "category": "produce"
+  },
+  {
+    "term": "cucuzza",
+    "category": "pantry"
+  },
+  {
+    "term": "culantro",
+    "category": "pantry"
+  },
+  {
+    "term": "cumin",
+    "category": "spice"
+  },
+  {
+    "term": "cuminseed",
+    "category": "pantry"
+  },
+  {
+    "term": "cummin",
+    "category": "pantry"
+  },
+  {
+    "term": "curaao",
+    "category": "pantry"
+  },
+  {
+    "term": "curd",
+    "category": "pantry"
+  },
+  {
+    "term": "currant",
+    "category": "pantry"
+  },
+  {
+    "term": "curry",
+    "category": "spice"
+  },
+  {
+    "term": "custard",
+    "category": "pantry"
+  },
+  {
+    "term": "cutlet",
+    "category": "pantry"
+  },
+  {
+    "term": "cuttlefish",
+    "category": "pantry"
+  },
+  {
+    "term": "daal",
+    "category": "pantry"
+  },
+  {
+    "term": "daikon",
+    "category": "produce"
+  },
+  {
+    "term": "daiya",
+    "category": "pantry"
+  },
+  {
+    "term": "dal",
+    "category": "pantry"
+  },
+  {
+    "term": "dandelion",
+    "category": "pantry"
+  },
+  {
+    "term": "dangmyun",
+    "category": "pantry"
+  },
+  {
+    "term": "dasheen",
+    "category": "pantry"
+  },
+  {
+    "term": "dashi",
+    "category": "pantry"
+  },
+  {
+    "term": "date",
+    "category": "pantry"
+  },
+  {
+    "term": "demi-glace",
+    "category": "pantry"
+  },
+  {
+    "term": "dhal",
+    "category": "pantry"
+  },
+  {
+    "term": "dijon",
+    "category": "pantry"
+  },
+  {
+    "term": "dill",
+    "category": "spice"
+  },
+  {
+    "term": "dillweed",
+    "category": "pantry"
+  },
+  {
+    "term": "ditalini",
+    "category": "pantry"
+  },
+  {
+    "term": "doenzang",
+    "category": "pantry"
+  },
+  {
+    "term": "dorito",
+    "category": "pantry"
+  },
+  {
+    "term": "doubanjiang",
+    "category": "pantry"
+  },
+  {
+    "term": "dough",
+    "category": "grain"
+  },
+  {
+    "term": "drambuie",
+    "category": "pantry"
+  },
+  {
+    "term": "dressing",
+    "category": "condiment"
+  },
+  {
+    "term": "dripping",
+    "category": "pantry"
+  },
+  {
+    "term": "drum",
+    "category": "pantry"
+  },
+  {
+    "term": "drummette",
+    "category": "pantry"
+  },
+  {
+    "term": "drumstick",
+    "category": "pantry"
+  },
+  {
+    "term": "duck",
+    "category": "meat"
+  },
+  {
+    "term": "duckling",
+    "category": "pantry"
+  },
+  {
+    "term": "dukkah",
+    "category": "pantry"
+  },
+  {
+    "term": "dulong",
+    "category": "pantry"
+  },
+  {
+    "term": "dumpling",
+    "category": "dish"
+  },
+  {
+    "term": "duxelle",
+    "category": "pantry"
+  },
+  {
+    "term": "ear",
+    "category": "pantry"
+  },
+  {
+    "term": "edam",
+    "category": "pantry"
+  },
+  {
+    "term": "edamame",
+    "category": "pantry"
+  },
+  {
+    "term": "eel",
+    "category": "pantry"
+  },
+  {
+    "term": "egg",
+    "category": "pantry"
+  },
+  {
+    "term": "eggnog",
+    "category": "pantry"
+  },
+  {
+    "term": "eggplant",
+    "category": "produce"
+  },
+  {
+    "term": "emmenthal",
+    "category": "pantry"
+  },
+  {
+    "term": "empanada",
+    "category": "pantry"
+  },
+  {
+    "term": "enchilada",
+    "category": "dish"
+  },
+  {
+    "term": "endive",
+    "category": "pantry"
+  },
+  {
+    "term": "enokitake",
+    "category": "pantry"
+  },
+  {
+    "term": "epazote",
+    "category": "herb"
+  },
+  {
+    "term": "erythritol",
+    "category": "pantry"
+  },
+  {
+    "term": "escargot",
+    "category": "pantry"
+  },
+  {
+    "term": "escarole",
+    "category": "pantry"
+  },
+  {
+    "term": "espresso",
+    "category": "beverage"
+  },
+  {
+    "term": "essence",
+    "category": "pantry"
+  },
+  {
+    "term": "extra",
+    "category": "pantry"
+  },
+  {
+    "term": "extract",
+    "category": "pantry"
+  },
+  {
+    "term": "falafel",
+    "category": "dish"
+  },
+  {
+    "term": "farfalline",
+    "category": "pantry"
+  },
+  {
+    "term": "farina",
+    "category": "pantry"
+  },
+  {
+    "term": "farofa",
+    "category": "pantry"
+  },
+  {
+    "term": "farro",
+    "category": "pantry"
+  },
+  {
+    "term": "fat",
+    "category": "pantry"
+  },
+  {
+    "term": "fatback",
+    "category": "pantry"
+  },
+  {
+    "term": "fedelini",
+    "category": "pantry"
+  },
+  {
+    "term": "fennel",
+    "category": "pantry"
+  },
+  {
+    "term": "fenugreek",
+    "category": "spice"
+  },
+  {
+    "term": "fern",
+    "category": "pantry"
+  },
+  {
+    "term": "fettucine",
+    "category": "pantry"
+  },
+  {
+    "term": "ficelle",
+    "category": "pantry"
+  },
+  {
+    "term": "fideo",
+    "category": "pantry"
+  },
+  {
+    "term": "fig",
+    "category": "produce"
+  },
+  {
+    "term": "fil",
+    "category": "pantry"
+  },
+  {
+    "term": "filet",
+    "category": "pantry"
+  },
+  {
+    "term": "fillet",
+    "category": "pantry"
+  },
+  {
+    "term": "filling",
+    "category": "pantry"
+  },
+  {
+    "term": "filo",
+    "category": "pantry"
+  },
+  {
+    "term": "fingerling",
+    "category": "pantry"
+  },
+  {
+    "term": "fire roasted salsa",
+    "category": "condiment"
+  },
+  {
+    "term": "fish",
+    "category": "seafood"
+  },
+  {
+    "term": "fishcake",
+    "category": "pantry"
+  },
+  {
+    "term": "flageolet",
+    "category": "pantry"
+  },
+  {
+    "term": "flaked",
+    "category": "pantry"
+  },
+  {
+    "term": "flan",
+    "category": "pantry"
+  },
+  {
+    "term": "flatbread",
+    "category": "pantry"
+  },
+  {
+    "term": "flavoring",
+    "category": "pantry"
+  },
+  {
+    "term": "flaxseed",
+    "category": "pantry"
+  },
+  {
+    "term": "floret",
+    "category": "pantry"
+  },
+  {
+    "term": "flounder",
+    "category": "pantry"
+  },
+  {
+    "term": "flour",
+    "category": "grain"
+  },
+  {
+    "term": "focaccia",
+    "category": "pantry"
+  },
+  {
+    "term": "foccacia",
+    "category": "pantry"
+  },
+  {
+    "term": "fontina",
+    "category": "pantry"
+  },
+  {
+    "term": "food",
+    "category": "pantry"
+  },
+  {
+    "term": "foot",
+    "category": "pantry"
+  },
+  {
+    "term": "fowl",
+    "category": "pantry"
+  },
+  {
+    "term": "frangelico",
+    "category": "pantry"
+  },
+  {
+    "term": "frangipane",
+    "category": "pantry"
+  },
+  {
+    "term": "frank",
+    "category": "pantry"
+  },
+  {
+    "term": "frankfurter",
+    "category": "pantry"
+  },
+  {
+    "term": "fregola",
+    "category": "pantry"
+  },
+  {
+    "term": "fresca",
+    "category": "pantry"
+  },
+  {
+    "term": "frisee",
+    "category": "pantry"
+  },
+  {
+    "term": "friselle",
+    "category": "pantry"
+  },
+  {
+    "term": "frito",
+    "category": "pantry"
+  },
+  {
+    "term": "frond",
+    "category": "pantry"
+  },
+  {
+    "term": "frosting",
+    "category": "sweet"
+  },
+  {
+    "term": "fructose",
+    "category": "pantry"
+  },
+  {
+    "term": "fruit",
+    "category": "produce"
+  },
+  {
+    "term": "fruitcake",
+    "category": "pantry"
+  },
+  {
+    "term": "fryer",
+    "category": "pantry"
+  },
+  {
+    "term": "furikake",
+    "category": "pantry"
+  },
+  {
+    "term": "fusilli",
+    "category": "pantry"
+  },
+  {
+    "term": "galanga",
+    "category": "pantry"
+  },
+  {
+    "term": "galangal",
+    "category": "spice"
+  },
+  {
+    "term": "galliano",
+    "category": "pantry"
+  },
+  {
+    "term": "game",
+    "category": "pantry"
+  },
+  {
+    "term": "ganache",
+    "category": "pantry"
+  },
+  {
+    "term": "gari",
+    "category": "pantry"
+  },
+  {
+    "term": "garlic",
+    "category": "produce"
+  },
+  {
+    "term": "garnish",
+    "category": "pantry"
+  },
+  {
+    "term": "gelatin",
+    "category": "pantry"
+  },
+  {
+    "term": "gelato",
+    "category": "pantry"
+  },
+  {
+    "term": "gemelli",
+    "category": "pantry"
+  },
+  {
+    "term": "genoise",
+    "category": "pantry"
+  },
+  {
+    "term": "ghee",
+    "category": "dairy"
+  },
+  {
+    "term": "gherkin",
+    "category": "pantry"
+  },
+  {
+    "term": "giardiniera",
+    "category": "pantry"
+  },
+  {
+    "term": "giblet",
+    "category": "pantry"
+  },
+  {
+    "term": "gin",
+    "category": "pantry"
+  },
+  {
+    "term": "ginger",
+    "category": "spice"
+  },
+  {
+    "term": "gingerroot",
+    "category": "pantry"
+  },
+  {
+    "term": "gingersnap",
+    "category": "pantry"
+  },
+  {
+    "term": "ginseng",
+    "category": "pantry"
+  },
+  {
+    "term": "glaze",
+    "category": "pantry"
+  },
+  {
+    "term": "glucose",
+    "category": "pantry"
+  },
+  {
+    "term": "gluten",
+    "category": "pantry"
+  },
+  {
+    "term": "gnocchi",
+    "category": "grain"
+  },
+  {
+    "term": "goat",
+    "category": "pantry"
+  },
+  {
+    "term": "gochugaru",
+    "category": "pantry"
+  },
+  {
+    "term": "goma",
+    "category": "pantry"
+  },
+  {
+    "term": "gomashio",
+    "category": "pantry"
+  },
+  {
+    "term": "goose",
+    "category": "pantry"
+  },
+  {
+    "term": "gooseberry",
+    "category": "pantry"
+  },
+  {
+    "term": "gorgonzola",
+    "category": "pantry"
+  },
+  {
+    "term": "gouda",
+    "category": "pantry"
+  },
+  {
+    "term": "grain",
+    "category": "pantry"
+  },
+  {
+    "term": "grained",
+    "category": "pantry"
+  },
+  {
+    "term": "grana",
+    "category": "pantry"
+  },
+  {
+    "term": "granita",
+    "category": "pantry"
+  },
+  {
+    "term": "granola",
+    "category": "pantry"
+  },
+  {
+    "term": "grape",
+    "category": "sweet"
+  },
+  {
+    "term": "grapefruit",
+    "category": "pantry"
+  },
+  {
+    "term": "grappa",
+    "category": "pantry"
+  },
+  {
+    "term": "graviera",
+    "category": "pantry"
+  },
+  {
+    "term": "gravlax",
+    "category": "pantry"
+  },
+  {
+    "term": "gravy",
+    "category": "pantry"
+  },
+  {
+    "term": "green",
+    "category": "produce"
+  },
+  {
+    "term": "gremolata",
+    "category": "pantry"
+  },
+  {
+    "term": "grenadine",
+    "category": "pantry"
+  },
+  {
+    "term": "grissini",
+    "category": "pantry"
+  },
+  {
+    "term": "grit",
+    "category": "pantry"
+  },
+  {
+    "term": "groundnut",
+    "category": "pantry"
+  },
+  {
+    "term": "grouper",
+    "category": "seafood"
+  },
+  {
+    "term": "guacamole",
+    "category": "condiment"
+  },
+  {
+    "term": "guajillo",
+    "category": "pantry"
+  },
+  {
+    "term": "guanabana",
+    "category": "pantry"
+  },
+  {
+    "term": "guanciale",
+    "category": "pantry"
+  },
+  {
+    "term": "guava",
+    "category": "pantry"
+  },
+  {
+    "term": "gumbo",
+    "category": "pantry"
+  },
+  {
+    "term": "gyoza",
+    "category": "pantry"
+  },
+  {
+    "term": "haba",
+    "category": "pantry"
+  },
+  {
+    "term": "habanero",
+    "category": "pantry"
+  },
+  {
+    "term": "hachiya",
+    "category": "pantry"
+  },
+  {
+    "term": "haddock",
+    "category": "pantry"
+  },
+  {
+    "term": "hakusai",
+    "category": "pantry"
+  },
+  {
+    "term": "halibut",
+    "category": "pantry"
+  },
+  {
+    "term": "haloumi",
+    "category": "pantry"
+  },
+  {
+    "term": "ham",
+    "category": "meat"
+  },
+  {
+    "term": "hamachi",
+    "category": "pantry"
+  },
+  {
+    "term": "hamburger",
+    "category": "pantry"
+  },
+  {
+    "term": "hand",
+    "category": "pantry"
+  },
+  {
+    "term": "harissa",
+    "category": "spice"
+  },
+  {
+    "term": "harusame",
+    "category": "pantry"
+  },
+  {
+    "term": "havarti",
+    "category": "pantry"
+  },
+  {
+    "term": "hazelnut",
+    "category": "pantry"
+  },
+  {
+    "term": "heeng",
+    "category": "pantry"
+  },
+  {
+    "term": "hen",
+    "category": "pantry"
+  },
+  {
+    "term": "herb",
+    "category": "pantry"
+  },
+  {
+    "term": "herbsaint",
+    "category": "pantry"
+  },
+  {
+    "term": "hibiscus",
+    "category": "pantry"
+  },
+  {
+    "term": "hijiki",
+    "category": "pantry"
+  },
+  {
+    "term": "hominy",
+    "category": "produce"
+  },
+  {
+    "term": "honey",
+    "category": "pantry"
+  },
+  {
+    "term": "honeydew",
+    "category": "pantry"
+  },
+  {
+    "term": "hop",
+    "category": "pantry"
+  },
+  {
+    "term": "horseradish",
+    "category": "pantry"
+  },
+  {
+    "term": "hot",
+    "category": "pantry"
+  },
+  {
+    "term": "hotdog",
+    "category": "dish"
+  },
+  {
+    "term": "huckleberry",
+    "category": "pantry"
+  },
+  {
+    "term": "huitlacoche",
+    "category": "pantry"
+  },
+  {
+    "term": "hummu",
+    "category": "pantry"
+  },
+  {
+    "term": "hyssop",
+    "category": "pantry"
+  },
+  {
+    "term": "ibarra",
+    "category": "pantry"
+  },
+  {
+    "term": "ice",
+    "category": "pantry"
+  },
+  {
+    "term": "iceberg",
+    "category": "pantry"
+  },
+  {
+    "term": "icing",
+    "category": "pantry"
+  },
+  {
+    "term": "idli",
+    "category": "pantry"
+  },
+  {
+    "term": "ikura",
+    "category": "pantry"
+  },
+  {
+    "term": "jack",
+    "category": "pantry"
+  },
+  {
+    "term": "jackfruit",
+    "category": "pantry"
+  },
+  {
+    "term": "jaggery",
+    "category": "sweet"
+  },
+  {
+    "term": "jalape",
+    "category": "pantry"
+  },
+  {
+    "term": "jam",
+    "category": "sweet"
+  },
+  {
+    "term": "jamaica",
+    "category": "pantry"
+  },
+  {
+    "term": "jambalaya",
+    "category": "pantry"
+  },
+  {
+    "term": "jarlsberg",
+    "category": "pantry"
+  },
+  {
+    "term": "jasmine",
+    "category": "pantry"
+  },
+  {
+    "term": "jeera",
+    "category": "spice"
+  },
+  {
+    "term": "jello",
+    "category": "pantry"
+  },
+  {
+    "term": "jelly",
+    "category": "pantry"
+  },
+  {
+    "term": "jicama",
+    "category": "pantry"
+  },
+  {
+    "term": "jimmy",
+    "category": "pantry"
+  },
+  {
+    "term": "juice",
+    "category": "beverage"
+  },
+  {
+    "term": "jujube",
+    "category": "pantry"
+  },
+  {
+    "term": "kahla",
+    "category": "pantry"
+  },
+  {
+    "term": "kahlua",
+    "category": "beverage"
+  },
+  {
+    "term": "kalamata",
+    "category": "pantry"
+  },
+  {
+    "term": "kale",
+    "category": "produce"
+  },
+  {
+    "term": "kalonji",
+    "category": "pantry"
+  },
+  {
+    "term": "kamaboko",
+    "category": "pantry"
+  },
+  {
+    "term": "kampyo",
+    "category": "pantry"
+  },
+  {
+    "term": "kangkong",
+    "category": "pantry"
+  },
+  {
+    "term": "kappa",
+    "category": "pantry"
+  },
+  {
+    "term": "karashi",
+    "category": "spice"
+  },
+  {
+    "term": "karo",
+    "category": "pantry"
+  },
+  {
+    "term": "kasha",
+    "category": "pantry"
+  },
+  {
+    "term": "kasseri",
+    "category": "pantry"
+  },
+  {
+    "term": "kasu",
+    "category": "pantry"
+  },
+  {
+    "term": "katakuriko",
+    "category": "pantry"
+  },
+  {
+    "term": "keema",
+    "category": "pantry"
+  },
+  {
+    "term": "kefalotyri",
+    "category": "dairy"
+  },
+  {
+    "term": "kefir",
+    "category": "pantry"
+  },
+  {
+    "term": "kelp",
+    "category": "pantry"
+  },
+  {
+    "term": "ketchup",
+    "category": "condiment"
+  },
+  {
+    "term": "ketjap",
+    "category": "pantry"
+  },
+  {
+    "term": "kewra",
+    "category": "pantry"
+  },
+  {
+    "term": "kha",
+    "category": "pantry"
+  },
+  {
+    "term": "khoa",
+    "category": "pantry"
+  },
+  {
+    "term": "kidney",
+    "category": "pantry"
+  },
+  {
+    "term": "kielbasa",
+    "category": "meat"
+  },
+  {
+    "term": "kimchi",
+    "category": "pantry"
+  },
+  {
+    "term": "kinchay",
+    "category": "pantry"
+  },
+  {
+    "term": "kingfish",
+    "category": "pantry"
+  },
+  {
+    "term": "kipper",
+    "category": "pantry"
+  },
+  {
+    "term": "kirsch",
+    "category": "pantry"
+  },
+  {
+    "term": "kirschenliqueur",
+    "category": "pantry"
+  },
+  {
+    "term": "kirschwasser",
+    "category": "pantry"
+  },
+  {
+    "term": "kiwi",
+    "category": "pantry"
+  },
+  {
+    "term": "kiwifruit",
+    "category": "pantry"
+  },
+  {
+    "term": "knoblauch",
+    "category": "pantry"
+  },
+  {
+    "term": "knockwurst",
+    "category": "pantry"
+  },
+  {
+    "term": "kochujang",
+    "category": "pantry"
+  },
+  {
+    "term": "kohlrabi",
+    "category": "pantry"
+  },
+  {
+    "term": "kokum",
+    "category": "pantry"
+  },
+  {
+    "term": "komatsuna",
+    "category": "pantry"
+  },
+  {
+    "term": "konbu",
+    "category": "pantry"
+  },
+  {
+    "term": "konnyaku",
+    "category": "pantry"
+  },
+  {
+    "term": "kumquat",
+    "category": "pantry"
+  },
+  {
+    "term": "ladyfinger",
+    "category": "pantry"
+  },
+  {
+    "term": "lager",
+    "category": "pantry"
+  },
+  {
+    "term": "lamb",
+    "category": "meat"
+  },
+  {
+    "term": "lambrusco",
+    "category": "pantry"
+  },
+  {
+    "term": "langoustine",
+    "category": "pantry"
+  },
+  {
+    "term": "lapsang",
+    "category": "pantry"
+  },
+  {
+    "term": "lard",
+    "category": "pantry"
+  },
+  {
+    "term": "lardon",
+    "category": "pantry"
+  },
+  {
+    "term": "lasagna",
+    "category": "dish"
+  },
+  {
+    "term": "lasagne",
+    "category": "dish"
+  },
+  {
+    "term": "lavash",
+    "category": "pantry"
+  },
+  {
+    "term": "lavender",
+    "category": "pantry"
+  },
+  {
+    "term": "leaf",
+    "category": "pantry"
+  },
+  {
+    "term": "lecithin",
+    "category": "pantry"
+  },
+  {
+    "term": "leek",
+    "category": "produce"
+  },
+  {
+    "term": "legume",
+    "category": "pantry"
+  },
+  {
+    "term": "lemon",
+    "category": "pantry"
+  },
+  {
+    "term": "lemonade",
+    "category": "pantry"
+  },
+  {
+    "term": "lemongrass",
+    "category": "produce"
+  },
+  {
+    "term": "lentil",
+    "category": "pantry"
+  },
+  {
+    "term": "lettuce",
+    "category": "produce"
+  },
+  {
+    "term": "lillet",
+    "category": "pantry"
+  },
+  {
+    "term": "lime",
+    "category": "pantry"
+  },
+  {
+    "term": "limeade",
+    "category": "pantry"
+  },
+  {
+    "term": "limoncello",
+    "category": "pantry"
+  },
+  {
+    "term": "lingcod",
+    "category": "pantry"
+  },
+  {
+    "term": "linguica",
+    "category": "pantry"
+  },
+  {
+    "term": "linguine",
+    "category": "grain"
+  },
+  {
+    "term": "linguini",
+    "category": "pantry"
+  },
+  {
+    "term": "linguisa",
+    "category": "pantry"
+  },
+  {
+    "term": "link",
+    "category": "pantry"
+  },
+  {
+    "term": "liqueur",
+    "category": "pantry"
+  },
+  {
+    "term": "liquid",
+    "category": "pantry"
+  },
+  {
+    "term": "liquor",
+    "category": "beverage"
+  },
+  {
+    "term": "liquorice",
+    "category": "beverage"
+  },
+  {
+    "term": "liver",
+    "category": "pantry"
+  },
+  {
+    "term": "liverwurst",
+    "category": "pantry"
+  },
+  {
+    "term": "loaf",
+    "category": "pantry"
+  },
+  {
+    "term": "lobster",
+    "category": "pantry"
+  },
+  {
+    "term": "loin",
+    "category": "pantry"
+  },
+  {
+    "term": "longan",
+    "category": "pantry"
+  },
+  {
+    "term": "longaniza",
+    "category": "pantry"
+  },
+  {
+    "term": "lox",
+    "category": "pantry"
+  },
+  {
+    "term": "lunch",
+    "category": "pantry"
+  },
+  {
+    "term": "lychee",
+    "category": "pantry"
+  },
+  {
+    "term": "mac and cheese",
+    "category": "dairy"
+  },
+  {
+    "term": "macaron",
+    "category": "pantry"
+  },
+  {
+    "term": "macaroni",
+    "category": "pantry"
+  },
+  {
+    "term": "mace",
+    "category": "spice"
+  },
+  {
+    "term": "mackerel",
+    "category": "pantry"
+  },
+  {
+    "term": "madeira",
+    "category": "beverage"
+  },
+  {
+    "term": "madeleine",
+    "category": "pantry"
+  },
+  {
+    "term": "maggi",
+    "category": "pantry"
+  },
+  {
+    "term": "mahimahi",
+    "category": "pantry"
+  },
+  {
+    "term": "mahlab",
+    "category": "pantry"
+  },
+  {
+    "term": "maifun",
+    "category": "pantry"
+  },
+  {
+    "term": "malt",
+    "category": "pantry"
+  },
+  {
+    "term": "maltose",
+    "category": "pantry"
+  },
+  {
+    "term": "mango",
+    "category": "produce"
+  },
+  {
+    "term": "manicotti",
+    "category": "pantry"
+  },
+  {
+    "term": "manouri",
+    "category": "pantry"
+  },
+  {
+    "term": "mantou",
+    "category": "pantry"
+  },
+  {
+    "term": "manzanilla",
+    "category": "pantry"
+  },
+  {
+    "term": "maraschino",
+    "category": "pantry"
+  },
+  {
+    "term": "margarine",
+    "category": "condiment"
+  },
+  {
+    "term": "marinade",
+    "category": "pantry"
+  },
+  {
+    "term": "marjoram",
+    "category": "pantry"
+  },
+  {
+    "term": "marmalade",
+    "category": "pantry"
+  },
+  {
+    "term": "marmite",
+    "category": "pantry"
+  },
+  {
+    "term": "marron",
+    "category": "pantry"
+  },
+  {
+    "term": "marrow",
+    "category": "pantry"
+  },
+  {
+    "term": "marshmallow",
+    "category": "sweet"
+  },
+  {
+    "term": "marzipan",
+    "category": "pantry"
+  },
+  {
+    "term": "masa",
+    "category": "grain"
+  },
+  {
+    "term": "masago",
+    "category": "pantry"
+  },
+  {
+    "term": "masala",
+    "category": "pantry"
+  },
+  {
+    "term": "mascarpone",
+    "category": "pantry"
+  },
+  {
+    "term": "matcha",
+    "category": "pantry"
+  },
+  {
+    "term": "matzo",
+    "category": "pantry"
+  },
+  {
+    "term": "mayonnaise",
+    "category": "condiment"
+  },
+  {
+    "term": "meal",
+    "category": "pantry"
+  },
+  {
+    "term": "meat",
+    "category": "pantry"
+  },
+  {
+    "term": "meatball",
+    "category": "dish"
+  },
+  {
+    "term": "meatloaf",
+    "category": "pantry"
+  },
+  {
+    "term": "mein",
+    "category": "pantry"
+  },
+  {
+    "term": "melissa",
+    "category": "pantry"
+  },
+  {
+    "term": "melon",
+    "category": "pantry"
+  },
+  {
+    "term": "membrillo",
+    "category": "pantry"
+  },
+  {
+    "term": "mentaiko",
+    "category": "pantry"
+  },
+  {
+    "term": "mentsuyu",
+    "category": "pantry"
+  },
+  {
+    "term": "meringue",
+    "category": "pantry"
+  },
+  {
+    "term": "merlot",
+    "category": "pantry"
+  },
+  {
+    "term": "merluza",
+    "category": "pantry"
+  },
+  {
+    "term": "mesclun",
+    "category": "pantry"
+  },
+  {
+    "term": "mexicorn",
+    "category": "pantry"
+  },
+  {
+    "term": "mezcal",
+    "category": "pantry"
+  },
+  {
+    "term": "mi",
+    "category": "pantry"
+  },
+  {
+    "term": "mian",
+    "category": "pantry"
+  },
+  {
+    "term": "microgreen",
+    "category": "pantry"
+  },
+  {
+    "term": "mie",
+    "category": "pantry"
+  },
+  {
+    "term": "milk",
+    "category": "dairy"
+  },
+  {
+    "term": "milkfish",
+    "category": "pantry"
+  },
+  {
+    "term": "millet",
+    "category": "pantry"
+  },
+  {
+    "term": "mincemeat",
+    "category": "pantry"
+  },
+  {
+    "term": "mint",
+    "category": "herb"
+  },
+  {
+    "term": "mirin",
+    "category": "pantry"
+  },
+  {
+    "term": "mirliton",
+    "category": "pantry"
+  },
+  {
+    "term": "miso",
+    "category": "pantry"
+  },
+  {
+    "term": "miswa",
+    "category": "pantry"
+  },
+  {
+    "term": "mitsuba",
+    "category": "pantry"
+  },
+  {
+    "term": "mizuna",
+    "category": "pantry"
+  },
+  {
+    "term": "mochi",
+    "category": "pantry"
+  },
+  {
+    "term": "mochiko",
+    "category": "pantry"
+  },
+  {
+    "term": "molass",
+    "category": "pantry"
+  },
+  {
+    "term": "monkfish",
+    "category": "pantry"
+  },
+  {
+    "term": "mooli",
+    "category": "pantry"
+  },
+  {
+    "term": "moonshine",
+    "category": "pantry"
+  },
+  {
+    "term": "moose",
+    "category": "pantry"
+  },
+  {
+    "term": "morcilla",
+    "category": "pantry"
+  },
+  {
+    "term": "morel",
+    "category": "pantry"
+  },
+  {
+    "term": "morsel",
+    "category": "pantry"
+  },
+  {
+    "term": "mortadella",
+    "category": "pantry"
+  },
+  {
+    "term": "mostaccioli",
+    "category": "pantry"
+  },
+  {
+    "term": "mostarda",
+    "category": "pantry"
+  },
+  {
+    "term": "mousse",
+    "category": "pantry"
+  },
+  {
+    "term": "msg",
+    "category": "pantry"
+  },
+  {
+    "term": "muenster",
+    "category": "pantry"
+  },
+  {
+    "term": "muesli",
+    "category": "pantry"
+  },
+  {
+    "term": "muffin",
+    "category": "pantry"
+  },
+  {
+    "term": "mullet",
+    "category": "pantry"
+  },
+  {
+    "term": "munch",
+    "category": "pantry"
+  },
+  {
+    "term": "muscadet",
+    "category": "pantry"
+  },
+  {
+    "term": "muscat",
+    "category": "pantry"
+  },
+  {
+    "term": "muscovy",
+    "category": "pantry"
+  },
+  {
+    "term": "mushroom",
+    "category": "produce"
+  },
+  {
+    "term": "mussel",
+    "category": "seafood"
+  },
+  {
+    "term": "mustard",
+    "category": "condiment"
+  },
+  {
+    "term": "mutton",
+    "category": "pantry"
+  },
+  {
+    "term": "myzithra",
+    "category": "dairy"
+  },
+  {
+    "term": "naan",
+    "category": "grain"
+  },
+  {
+    "term": "nashi",
+    "category": "pantry"
+  },
+  {
+    "term": "natto",
+    "category": "pantry"
+  },
+  {
+    "term": "nectarine",
+    "category": "pantry"
+  },
+  {
+    "term": "neufchtel",
+    "category": "pantry"
+  },
+  {
+    "term": "nonpareil",
+    "category": "pantry"
+  },
+  {
+    "term": "noodle",
+    "category": "grain"
+  },
+  {
+    "term": "nopale",
+    "category": "pantry"
+  },
+  {
+    "term": "nopalito",
+    "category": "pantry"
+  },
+  {
+    "term": "nori",
+    "category": "pantry"
+  },
+  {
+    "term": "nut",
+    "category": "pantry"
+  },
+  {
+    "term": "nutella",
+    "category": "pantry"
+  },
+  {
+    "term": "nutmeg",
+    "category": "spice"
+  },
+  {
+    "term": "oat",
+    "category": "grain"
+  },
+  {
+    "term": "oatmeal",
+    "category": "pantry"
+  },
+  {
+    "term": "octopus",
+    "category": "pantry"
+  },
+  {
+    "term": "ogura-an",
+    "category": "pantry"
+  },
+  {
+    "term": "oil",
+    "category": "pantry"
+  },
+  {
+    "term": "okra",
+    "category": "produce"
+  },
+  {
+    "term": "oleo",
+    "category": "pantry"
+  },
+  {
+    "term": "olive",
+    "category": "pantry"
+  },
+  {
+    "term": "onion",
+    "category": "produce"
+  },
+  {
+    "term": "orange",
+    "category": "produce"
+  },
+  {
+    "term": "orchid",
+    "category": "pantry"
+  },
+  {
+    "term": "orecchiette",
+    "category": "pantry"
+  },
+  {
+    "term": "oregano",
+    "category": "spice"
+  },
+  {
+    "term": "orzo",
+    "category": "grain"
+  },
+  {
+    "term": "other",
+    "category": "pantry"
+  },
+  {
+    "term": "ouzo",
+    "category": "pantry"
+  },
+  {
+    "term": "oxtail",
+    "category": "pantry"
+  },
+  {
+    "term": "oyster",
+    "category": "seafood"
+  },
+  {
+    "term": "paccheri",
+    "category": "pantry"
+  },
+  {
+    "term": "pancake",
+    "category": "pantry"
+  },
+  {
+    "term": "pancetta",
+    "category": "pantry"
+  },
+  {
+    "term": "pancit",
+    "category": "pantry"
+  },
+  {
+    "term": "paneer",
+    "category": "pantry"
+  },
+  {
+    "term": "panela",
+    "category": "pantry"
+  },
+  {
+    "term": "panettone",
+    "category": "pantry"
+  },
+  {
+    "term": "pangasiu",
+    "category": "pantry"
+  },
+  {
+    "term": "panko",
+    "category": "pantry"
+  },
+  {
+    "term": "pansy",
+    "category": "pantry"
+  },
+  {
+    "term": "papad",
+    "category": "pantry"
+  },
+  {
+    "term": "papalo",
+    "category": "pantry"
+  },
+  {
+    "term": "papaya",
+    "category": "pantry"
+  },
+  {
+    "term": "pappadam",
+    "category": "pantry"
+  },
+  {
+    "term": "pappardelle",
+    "category": "pantry"
+  },
+  {
+    "term": "paprika",
+    "category": "spice"
+  },
+  {
+    "term": "paratha",
+    "category": "pantry"
+  },
+  {
+    "term": "parmigiana-reggiano",
+    "category": "pantry"
+  },
+  {
+    "term": "parmigiano",
+    "category": "pantry"
+  },
+  {
+    "term": "parsley",
+    "category": "produce"
+  },
+  {
+    "term": "parsnip",
+    "category": "produce"
+  },
+  {
+    "term": "pasilla",
+    "category": "pantry"
+  },
+  {
+    "term": "passata",
+    "category": "pantry"
+  },
+  {
+    "term": "pasta",
+    "category": "grain"
+  },
+  {
+    "term": "pasti",
+    "category": "pantry"
+  },
+  {
+    "term": "pastina",
+    "category": "pantry"
+  },
+  {
+    "term": "pastry",
+    "category": "pantry"
+  },
+  {
+    "term": "pati",
+    "category": "pantry"
+  },
+  {
+    "term": "pea",
+    "category": "produce"
+  },
+  {
+    "term": "peach",
+    "category": "sweet"
+  },
+  {
+    "term": "peanut",
+    "category": "pantry"
+  },
+  {
+    "term": "peapod",
+    "category": "pantry"
+  },
+  {
+    "term": "pear",
+    "category": "sweet"
+  },
+  {
+    "term": "pecan",
+    "category": "pantry"
+  },
+  {
+    "term": "pectin",
+    "category": "pantry"
+  },
+  {
+    "term": "penne",
+    "category": "grain"
+  },
+  {
+    "term": "peperoncini",
+    "category": "pantry"
+  },
+  {
+    "term": "peperoncino",
+    "category": "pantry"
+  },
+  {
+    "term": "pepita",
+    "category": "produce"
+  },
+  {
+    "term": "peppadew",
+    "category": "pantry"
+  },
+  {
+    "term": "pepper",
+    "category": "produce"
+  },
+  {
+    "term": "peppercorn",
+    "category": "produce"
+  },
+  {
+    "term": "peppermint",
+    "category": "pantry"
+  },
+  {
+    "term": "pepperocini",
+    "category": "pantry"
+  },
+  {
+    "term": "pepperoncini",
+    "category": "pantry"
+  },
+  {
+    "term": "pepperoni",
+    "category": "pantry"
+  },
+  {
+    "term": "perciatelli",
+    "category": "pantry"
+  },
+  {
+    "term": "perilla",
+    "category": "pantry"
+  },
+  {
+    "term": "pernod",
+    "category": "pantry"
+  },
+  {
+    "term": "persimmon",
+    "category": "pantry"
+  },
+  {
+    "term": "pesto",
+    "category": "condiment"
+  },
+  {
+    "term": "pheasant",
+    "category": "pantry"
+  },
+  {
+    "term": "phyllo",
+    "category": "grain"
+  },
+  {
+    "term": "picholine",
+    "category": "pantry"
+  },
+  {
+    "term": "pickle",
+    "category": "condiment"
+  },
+  {
+    "term": "pie",
+    "category": "pantry"
+  },
+  {
+    "term": "piecrust",
+    "category": "pantry"
+  },
+  {
+    "term": "pierogi",
+    "category": "pantry"
+  },
+  {
+    "term": "pig",
+    "category": "pantry"
+  },
+  {
+    "term": "pignoli",
+    "category": "pantry"
+  },
+  {
+    "term": "pike",
+    "category": "pantry"
+  },
+  {
+    "term": "piloncillo",
+    "category": "pantry"
+  },
+  {
+    "term": "pilsner",
+    "category": "pantry"
+  },
+  {
+    "term": "pimento",
+    "category": "spice"
+  },
+  {
+    "term": "pimenton",
+    "category": "pantry"
+  },
+  {
+    "term": "pineapple",
+    "category": "sweet"
+  },
+  {
+    "term": "pinenut",
+    "category": "produce"
+  },
+  {
+    "term": "pisco",
+    "category": "pantry"
+  },
+  {
+    "term": "pistachio",
+    "category": "pantry"
+  },
+  {
+    "term": "pistou",
+    "category": "pantry"
+  },
+  {
+    "term": "pita",
+    "category": "pantry"
+  },
+  {
+    "term": "pizza",
+    "category": "dish"
+  },
+  {
+    "term": "plantain",
+    "category": "produce"
+  },
+  {
+    "term": "plum",
+    "category": "pantry"
+  },
+  {
+    "term": "poblano",
+    "category": "pantry"
+  },
+  {
+    "term": "poha",
+    "category": "pantry"
+  },
+  {
+    "term": "poi",
+    "category": "pantry"
+  },
+  {
+    "term": "polenta",
+    "category": "grain"
+  },
+  {
+    "term": "pollock",
+    "category": "pantry"
+  },
+  {
+    "term": "pomegranate",
+    "category": "pantry"
+  },
+  {
+    "term": "pomelo",
+    "category": "pantry"
+  },
+  {
+    "term": "ponzu",
+    "category": "pantry"
+  },
+  {
+    "term": "poolish",
+    "category": "pantry"
+  },
+  {
+    "term": "popcorn",
+    "category": "pantry"
+  },
+  {
+    "term": "poppadom",
+    "category": "pantry"
+  },
+  {
+    "term": "poppyseed",
+    "category": "pantry"
+  },
+  {
+    "term": "porcini",
+    "category": "pantry"
+  },
+  {
+    "term": "pork",
+    "category": "meat"
+  },
+  {
+    "term": "port",
+    "category": "pantry"
+  },
+  {
+    "term": "porter",
+    "category": "pantry"
+  },
+  {
+    "term": "posole",
+    "category": "pantry"
+  },
+  {
+    "term": "potato",
+    "category": "produce"
+  },
+  {
+    "term": "poultry",
+    "category": "pantry"
+  },
+  {
+    "term": "poundcake",
+    "category": "pantry"
+  },
+  {
+    "term": "poussin",
+    "category": "pantry"
+  },
+  {
+    "term": "pozole",
+    "category": "pantry"
+  },
+  {
+    "term": "praline",
+    "category": "pantry"
+  },
+  {
+    "term": "prawn",
+    "category": "seafood"
+  },
+  {
+    "term": "preserve",
+    "category": "pantry"
+  },
+  {
+    "term": "prosciutto",
+    "category": "meat"
+  },
+  {
+    "term": "proscuitto",
+    "category": "pantry"
+  },
+  {
+    "term": "prosecco",
+    "category": "pantry"
+  },
+  {
+    "term": "prune",
+    "category": "pantry"
+  },
+  {
+    "term": "pudding",
+    "category": "pantry"
+  },
+  {
+    "term": "pummelo",
+    "category": "pantry"
+  },
+  {
+    "term": "pumpernickel",
+    "category": "pantry"
+  },
+  {
+    "term": "pumpkin",
+    "category": "pantry"
+  },
+  {
+    "term": "quail",
+    "category": "pantry"
+  },
+  {
+    "term": "quince",
+    "category": "pantry"
+  },
+  {
+    "term": "quinoa",
+    "category": "grain"
+  },
+  {
+    "term": "rabbit",
+    "category": "pantry"
+  },
+  {
+    "term": "raclette",
+    "category": "pantry"
+  },
+  {
+    "term": "radicchio",
+    "category": "produce"
+  },
+  {
+    "term": "radish",
+    "category": "produce"
+  },
+  {
+    "term": "ragu",
+    "category": "pantry"
+  },
+  {
+    "term": "raisin",
+    "category": "produce"
+  },
+  {
+    "term": "raita",
+    "category": "pantry"
+  },
+  {
+    "term": "rajma",
+    "category": "pantry"
+  },
+  {
+    "term": "raki",
+    "category": "pantry"
+  },
+  {
+    "term": "raman",
+    "category": "pantry"
+  },
+  {
+    "term": "ramen",
+    "category": "dish"
+  },
+  {
+    "term": "ramp",
+    "category": "produce"
+  },
+  {
+    "term": "rape",
+    "category": "pantry"
+  },
+  {
+    "term": "raspberry",
+    "category": "produce"
+  },
+  {
+    "term": "ratatouille",
+    "category": "pantry"
+  },
+  {
+    "term": "ravioli",
+    "category": "pantry"
+  },
+  {
+    "term": "ravva",
+    "category": "pantry"
+  },
+  {
+    "term": "reblochon",
+    "category": "pantry"
+  },
+  {
+    "term": "redfish",
+    "category": "pantry"
+  },
+  {
+    "term": "relish",
+    "category": "pantry"
+  },
+  {
+    "term": "remoulade",
+    "category": "pantry"
+  },
+  {
+    "term": "rennet",
+    "category": "pantry"
+  },
+  {
+    "term": "reposado",
+    "category": "pantry"
+  },
+  {
+    "term": "rhubarb",
+    "category": "produce"
+  },
+  {
+    "term": "rib",
+    "category": "pantry"
+  },
+  {
+    "term": "riblet",
+    "category": "pantry"
+  },
+  {
+    "term": "ricard",
+    "category": "pantry"
+  },
+  {
+    "term": "rice",
+    "category": "grain"
+  },
+  {
+    "term": "ricotta",
+    "category": "dairy"
+  },
+  {
+    "term": "riesling",
+    "category": "pantry"
+  },
+  {
+    "term": "rigatoni",
+    "category": "pantry"
+  },
+  {
+    "term": "rioja",
+    "category": "pantry"
+  },
+  {
+    "term": "riso",
+    "category": "pantry"
+  },
+  {
+    "term": "risotto",
+    "category": "pantry"
+  },
+  {
+    "term": "roast",
+    "category": "pantry"
+  },
+  {
+    "term": "robiola",
+    "category": "pantry"
+  },
+  {
+    "term": "rockfish",
+    "category": "pantry"
+  },
+  {
+    "term": "roe",
+    "category": "pantry"
+  },
+  {
+    "term": "roll",
+    "category": "grain"
+  },
+  {
+    "term": "romana",
+    "category": "pantry"
+  },
+  {
+    "term": "rooster",
+    "category": "pantry"
+  },
+  {
+    "term": "roquefort",
+    "category": "pantry"
+  },
+  {
+    "term": "rosemary",
+    "category": "herb"
+  },
+  {
+    "term": "rosewater",
+    "category": "pantry"
+  },
+  {
+    "term": "rotelle",
+    "category": "pantry"
+  },
+  {
+    "term": "roti",
+    "category": "pantry"
+  },
+  {
+    "term": "rotini",
+    "category": "pantry"
+  },
+  {
+    "term": "rouille",
+    "category": "pantry"
+  },
+  {
+    "term": "round",
+    "category": "pantry"
+  },
+  {
+    "term": "roux",
+    "category": "pantry"
+  },
+  {
+    "term": "rub",
+    "category": "pantry"
+  },
+  {
+    "term": "rum",
+    "category": "beverage"
+  },
+  {
+    "term": "rusk",
+    "category": "pantry"
+  },
+  {
+    "term": "russet",
+    "category": "pantry"
+  },
+  {
+    "term": "rutabaga",
+    "category": "produce"
+  },
+  {
+    "term": "rye",
+    "category": "pantry"
+  },
+  {
+    "term": "saba",
+    "category": "pantry"
+  },
+  {
+    "term": "sablefish",
+    "category": "pantry"
+  },
+  {
+    "term": "safflower",
+    "category": "pantry"
+  },
+  {
+    "term": "saffron",
+    "category": "spice"
+  },
+  {
+    "term": "sage",
+    "category": "herb"
+  },
+  {
+    "term": "sago",
+    "category": "pantry"
+  },
+  {
+    "term": "sake",
+    "category": "beverage"
+  },
+  {
+    "term": "saki",
+    "category": "pantry"
+  },
+  {
+    "term": "salad",
+    "category": "dish"
+  },
+  {
+    "term": "salami",
+    "category": "pantry"
+  },
+  {
+    "term": "salmon",
+    "category": "pantry"
+  },
+  {
+    "term": "salsa",
+    "category": "condiment"
+  },
+  {
+    "term": "salsify",
+    "category": "pantry"
+  },
+  {
+    "term": "salt",
+    "category": "pantry"
+  },
+  {
+    "term": "saltine",
+    "category": "pantry"
+  },
+  {
+    "term": "saltpeter",
+    "category": "pantry"
+  },
+  {
+    "term": "sambuca",
+    "category": "pantry"
+  },
+  {
+    "term": "samphire",
+    "category": "pantry"
+  },
+  {
+    "term": "sandwich",
+    "category": "dish"
+  },
+  {
+    "term": "sangiovese",
+    "category": "pantry"
+  },
+  {
+    "term": "sangria",
+    "category": "pantry"
+  },
+  {
+    "term": "sansho",
+    "category": "pantry"
+  },
+  {
+    "term": "sardine",
+    "category": "pantry"
+  },
+  {
+    "term": "satsuma",
+    "category": "pantry"
+  },
+  {
+    "term": "sauce",
+    "category": "condiment"
+  },
+  {
+    "term": "sauerkraut",
+    "category": "pantry"
+  },
+  {
+    "term": "sausage",
+    "category": "meat"
+  },
+  {
+    "term": "sauterne",
+    "category": "pantry"
+  },
+  {
+    "term": "savoiardi",
+    "category": "pantry"
+  },
+  {
+    "term": "savory",
+    "category": "pantry"
+  },
+  {
+    "term": "sazon",
+    "category": "pantry"
+  },
+  {
+    "term": "scallion",
+    "category": "pantry"
+  },
+  {
+    "term": "scallop",
+    "category": "pantry"
+  },
+  {
+    "term": "schmaltz",
+    "category": "pantry"
+  },
+  {
+    "term": "schnapp",
+    "category": "pantry"
+  },
+  {
+    "term": "scone",
+    "category": "pantry"
+  },
+  {
+    "term": "scotch",
+    "category": "pantry"
+  },
+  {
+    "term": "scrod",
+    "category": "pantry"
+  },
+  {
+    "term": "seafood",
+    "category": "pantry"
+  },
+  {
+    "term": "seasoning",
+    "category": "spice"
+  },
+  {
+    "term": "seaweed",
+    "category": "pantry"
+  },
+  {
+    "term": "seed",
+    "category": "pantry"
+  },
+  {
+    "term": "seitan",
+    "category": "pantry"
+  },
+  {
+    "term": "seltzer",
+    "category": "pantry"
+  },
+  {
+    "term": "semolina",
+    "category": "pantry"
+  },
+  {
+    "term": "serrano",
+    "category": "spice"
+  },
+  {
+    "term": "sesame",
+    "category": "pantry"
+  },
+  {
+    "term": "shallot",
+    "category": "produce"
+  },
+  {
+    "term": "shank",
+    "category": "pantry"
+  },
+  {
+    "term": "shaoxing",
+    "category": "pantry"
+  },
+  {
+    "term": "shark",
+    "category": "pantry"
+  },
+  {
+    "term": "sheepshead",
+    "category": "pantry"
+  },
+  {
+    "term": "shell",
+    "category": "pantry"
+  },
+  {
+    "term": "shellfish",
+    "category": "pantry"
+  },
+  {
+    "term": "sherbet",
+    "category": "pantry"
+  },
+  {
+    "term": "sherry",
+    "category": "pantry"
+  },
+  {
+    "term": "shiitake",
+    "category": "pantry"
+  },
+  {
+    "term": "shirataki",
+    "category": "pantry"
+  },
+  {
+    "term": "shiraz",
+    "category": "pantry"
+  },
+  {
+    "term": "shiromiso",
+    "category": "pantry"
+  },
+  {
+    "term": "shiso",
+    "category": "herb"
+  },
+  {
+    "term": "shoga",
+    "category": "pantry"
+  },
+  {
+    "term": "shortbread",
+    "category": "pantry"
+  },
+  {
+    "term": "shortcake",
+    "category": "pantry"
+  },
+  {
+    "term": "shortening",
+    "category": "pantry"
+  },
+  {
+    "term": "shoyu",
+    "category": "pantry"
+  },
+  {
+    "term": "shrimp",
+    "category": "seafood"
+  },
+  {
+    "term": "shungiku",
+    "category": "pantry"
+  },
+  {
+    "term": "silver",
+    "category": "pantry"
+  },
+  {
+    "term": "sirloin",
+    "category": "meat"
+  },
+  {
+    "term": "skate",
+    "category": "pantry"
+  },
+  {
+    "term": "slaw",
+    "category": "pantry"
+  },
+  {
+    "term": "snack",
+    "category": "pantry"
+  },
+  {
+    "term": "snail",
+    "category": "pantry"
+  },
+  {
+    "term": "snap",
+    "category": "pantry"
+  },
+  {
+    "term": "snapper",
+    "category": "pantry"
+  },
+  {
+    "term": "soba",
+    "category": "grain"
+  },
+  {
+    "term": "sobrasada",
+    "category": "pantry"
+  },
+  {
+    "term": "soda",
+    "category": "pantry"
+  },
+  {
+    "term": "sofrito",
+    "category": "pantry"
+  },
+  {
+    "term": "sole",
+    "category": "pantry"
+  },
+  {
+    "term": "soman",
+    "category": "pantry"
+  },
+  {
+    "term": "sooji",
+    "category": "pantry"
+  },
+  {
+    "term": "soppressata",
+    "category": "pantry"
+  },
+  {
+    "term": "sorbet",
+    "category": "pantry"
+  },
+  {
+    "term": "sorghum",
+    "category": "grain"
+  },
+  {
+    "term": "sorrel",
+    "category": "pantry"
+  },
+  {
+    "term": "soup",
+    "category": "pantry"
+  },
+  {
+    "term": "sourdough",
+    "category": "pantry"
+  },
+  {
+    "term": "soursop",
+    "category": "pantry"
+  },
+  {
+    "term": "soy",
+    "category": "pantry"
+  },
+  {
+    "term": "spaghetti",
+    "category": "grain"
+  },
+  {
+    "term": "spaghettini",
+    "category": "pantry"
+  },
+  {
+    "term": "spam",
+    "category": "pantry"
+  },
+  {
+    "term": "sparerib",
+    "category": "pantry"
+  },
+  {
+    "term": "spearmint",
+    "category": "pantry"
+  },
+  {
+    "term": "speck",
+    "category": "pantry"
+  },
+  {
+    "term": "spelt",
+    "category": "pantry"
+  },
+  {
+    "term": "spice",
+    "category": "spice"
+  },
+  {
+    "term": "spinach",
+    "category": "produce"
+  },
+  {
+    "term": "splenda",
+    "category": "pantry"
+  },
+  {
+    "term": "sponge",
+    "category": "pantry"
+  },
+  {
+    "term": "sprinkle",
+    "category": "sweet"
+  },
+  {
+    "term": "sprite",
+    "category": "pantry"
+  },
+  {
+    "term": "sprout",
+    "category": "pantry"
+  },
+  {
+    "term": "squab",
+    "category": "pantry"
+  },
+  {
+    "term": "squash",
+    "category": "produce"
+  },
+  {
+    "term": "squid",
+    "category": "seafood"
+  },
+  {
+    "term": "squirt",
+    "category": "pantry"
+  },
+  {
+    "term": "sriracha",
+    "category": "condiment"
+  },
+  {
+    "term": "starch",
+    "category": "pantry"
+  },
+  {
+    "term": "steak",
+    "category": "meat"
+  },
+  {
+    "term": "steamer",
+    "category": "pantry"
+  },
+  {
+    "term": "stellette",
+    "category": "pantry"
+  },
+  {
+    "term": "stevia",
+    "category": "pantry"
+  },
+  {
+    "term": "stew",
+    "category": "pantry"
+  },
+  {
+    "term": "stilton",
+    "category": "pantry"
+  },
+  {
+    "term": "stock",
+    "category": "pantry"
+  },
+  {
+    "term": "stolichnaya",
+    "category": "pantry"
+  },
+  {
+    "term": "stout",
+    "category": "pantry"
+  },
+  {
+    "term": "strawberry",
+    "category": "sweet"
+  },
+  {
+    "term": "strozzapreti",
+    "category": "pantry"
+  },
+  {
+    "term": "stuffing",
+    "category": "pantry"
+  },
+  {
+    "term": "sturgeon",
+    "category": "pantry"
+  },
+  {
+    "term": "sucanat",
+    "category": "pantry"
+  },
+  {
+    "term": "suet",
+    "category": "pantry"
+  },
+  {
+    "term": "sugar",
+    "category": "sweet"
+  },
+  {
+    "term": "sugarcane",
+    "category": "pantry"
+  },
+  {
+    "term": "sultana",
+    "category": "pantry"
+  },
+  {
+    "term": "sumac",
+    "category": "pantry"
+  },
+  {
+    "term": "sunchoke",
+    "category": "pantry"
+  },
+  {
+    "term": "sushi",
+    "category": "dish"
+  },
+  {
+    "term": "swede",
+    "category": "pantry"
+  },
+  {
+    "term": "sweetbread",
+    "category": "pantry"
+  },
+  {
+    "term": "sweetener",
+    "category": "pantry"
+  },
+  {
+    "term": "swis",
+    "category": "pantry"
+  },
+  {
+    "term": "swordfish",
+    "category": "pantry"
+  },
+  {
+    "term": "syrup",
+    "category": "pantry"
+  },
+  {
+    "term": "taco",
+    "category": "dish"
+  },
+  {
+    "term": "tagliarini",
+    "category": "pantry"
+  },
+  {
+    "term": "tagliatelle",
+    "category": "pantry"
+  },
+  {
+    "term": "tahini",
+    "category": "pantry"
+  },
+  {
+    "term": "taleggio",
+    "category": "pantry"
+  },
+  {
+    "term": "tallow",
+    "category": "pantry"
+  },
+  {
+    "term": "tamale",
+    "category": "pantry"
+  },
+  {
+    "term": "tamarind",
+    "category": "pantry"
+  },
+  {
+    "term": "tangelo",
+    "category": "pantry"
+  },
+  {
+    "term": "tangerine",
+    "category": "pantry"
+  },
+  {
+    "term": "tapenade",
+    "category": "pantry"
+  },
+  {
+    "term": "tapioca",
+    "category": "pantry"
+  },
+  {
+    "term": "tarama",
+    "category": "pantry"
+  },
+  {
+    "term": "taro",
+    "category": "pantry"
+  },
+  {
+    "term": "tarragon",
+    "category": "pantry"
+  },
+  {
+    "term": "tart",
+    "category": "pantry"
+  },
+  {
+    "term": "tasso",
+    "category": "pantry"
+  },
+  {
+    "term": "tatsoi",
+    "category": "pantry"
+  },
+  {
+    "term": "tea",
+    "category": "pantry"
+  },
+  {
+    "term": "teff",
+    "category": "pantry"
+  },
+  {
+    "term": "teleme",
+    "category": "pantry"
+  },
+  {
+    "term": "tempeh",
+    "category": "pantry"
+  },
+  {
+    "term": "tenderloin",
+    "category": "pantry"
+  },
+  {
+    "term": "tentacle",
+    "category": "pantry"
+  },
+  {
+    "term": "tequila",
+    "category": "beverage"
+  },
+  {
+    "term": "thickener",
+    "category": "pantry"
+  },
+  {
+    "term": "thyme",
+    "category": "herb"
+  },
+  {
+    "term": "tilapia",
+    "category": "pantry"
+  },
+  {
+    "term": "toast",
+    "category": "pantry"
+  },
+  {
+    "term": "tobiko",
+    "category": "pantry"
+  },
+  {
+    "term": "tofu",
+    "category": "pantry"
+  },
+  {
+    "term": "togarashi",
+    "category": "pantry"
+  },
+  {
+    "term": "tomatillo",
+    "category": "produce"
+  },
+  {
+    "term": "tomato",
+    "category": "produce"
+  },
+  {
+    "term": "tongue",
+    "category": "pantry"
+  },
+  {
+    "term": "topping",
+    "category": "pantry"
+  },
+  {
+    "term": "tortellini",
+    "category": "pantry"
+  },
+  {
+    "term": "tortelloni",
+    "category": "pantry"
+  },
+  {
+    "term": "tortilla",
+    "category": "pantry"
+  },
+  {
+    "term": "tostada",
+    "category": "pantry"
+  },
+  {
+    "term": "tostito",
+    "category": "pantry"
+  },
+  {
+    "term": "treacle",
+    "category": "pantry"
+  },
+  {
+    "term": "treviso",
+    "category": "pantry"
+  },
+  {
+    "term": "tripe",
+    "category": "pantry"
+  },
+  {
+    "term": "triscuit",
+    "category": "pantry"
+  },
+  {
+    "term": "trout",
+    "category": "pantry"
+  },
+  {
+    "term": "truffle",
+    "category": "produce"
+  },
+  {
+    "term": "tuaca",
+    "category": "pantry"
+  },
+  {
+    "term": "tubetti",
+    "category": "pantry"
+  },
+  {
+    "term": "tubettini",
+    "category": "pantry"
+  },
+  {
+    "term": "tumeric",
+    "category": "spice"
+  },
+  {
+    "term": "tuna",
+    "category": "seafood"
+  },
+  {
+    "term": "tuong",
+    "category": "pantry"
+  },
+  {
+    "term": "turbinado",
+    "category": "pantry"
+  },
+  {
+    "term": "turbot",
+    "category": "pantry"
+  },
+  {
+    "term": "turkey",
+    "category": "meat"
+  },
+  {
+    "term": "turnip",
+    "category": "produce"
+  },
+  {
+    "term": "turtle",
+    "category": "pantry"
+  },
+  {
+    "term": "tvp",
+    "category": "pantry"
+  },
+  {
+    "term": "tzatziki",
+    "category": "pantry"
+  },
+  {
+    "term": "udon",
+    "category": "grain"
+  },
+  {
+    "term": "umeboshi",
+    "category": "pantry"
+  },
+  {
+    "term": "unagi",
+    "category": "pantry"
+  },
+  {
+    "term": "uni",
+    "category": "pantry"
+  },
+  {
+    "term": "v8",
+    "category": "pantry"
+  },
+  {
+    "term": "val",
+    "category": "pantry"
+  },
+  {
+    "term": "vanilla",
+    "category": "pantry"
+  },
+  {
+    "term": "veal",
+    "category": "pantry"
+  },
+  {
+    "term": "vegetable",
+    "category": "produce"
+  },
+  {
+    "term": "veggie",
+    "category": "pantry"
+  },
+  {
+    "term": "velveeta",
+    "category": "pantry"
+  },
+  {
+    "term": "venison",
+    "category": "pantry"
+  },
+  {
+    "term": "verju",
+    "category": "pantry"
+  },
+  {
+    "term": "verjuice",
+    "category": "pantry"
+  },
+  {
+    "term": "vermicelli",
+    "category": "grain"
+  },
+  {
+    "term": "vermouth",
+    "category": "pantry"
+  },
+  {
+    "term": "vidalia",
+    "category": "pantry"
+  },
+  {
+    "term": "vinaigrette",
+    "category": "pantry"
+  },
+  {
+    "term": "vinegar",
+    "category": "condiment"
+  },
+  {
+    "term": "violet",
+    "category": "pantry"
+  },
+  {
+    "term": "vodka",
+    "category": "pantry"
+  },
+  {
+    "term": "wafer",
+    "category": "pantry"
+  },
+  {
+    "term": "waffle",
+    "category": "pantry"
+  },
+  {
+    "term": "wakame",
+    "category": "pantry"
+  },
+  {
+    "term": "walnut",
+    "category": "pantry"
+  },
+  {
+    "term": "wasabe",
+    "category": "pantry"
+  },
+  {
+    "term": "wasabi",
+    "category": "pantry"
+  },
+  {
+    "term": "water",
+    "category": "beverage"
+  },
+  {
+    "term": "watercress",
+    "category": "produce"
+  },
+  {
+    "term": "watermelon",
+    "category": "pantry"
+  },
+  {
+    "term": "wensleydale",
+    "category": "pantry"
+  },
+  {
+    "term": "wheat",
+    "category": "grain"
+  },
+  {
+    "term": "wheatberry",
+    "category": "pantry"
+  },
+  {
+    "term": "wheel",
+    "category": "pantry"
+  },
+  {
+    "term": "whey",
+    "category": "pantry"
+  },
+  {
+    "term": "whiskey",
+    "category": "beverage"
+  },
+  {
+    "term": "whitefish",
+    "category": "pantry"
+  },
+  {
+    "term": "wiener",
+    "category": "pantry"
+  },
+  {
+    "term": "wine",
+    "category": "beverage"
+  },
+  {
+    "term": "winesap",
+    "category": "pantry"
+  },
+  {
+    "term": "wish-bone",
+    "category": "pantry"
+  },
+  {
+    "term": "wondra",
+    "category": "pantry"
+  },
+  {
+    "term": "xuxu",
+    "category": "pantry"
+  },
+  {
+    "term": "yaki-nori",
+    "category": "pantry"
+  },
+  {
+    "term": "yam",
+    "category": "produce"
+  },
+  {
+    "term": "yeast",
+    "category": "pantry"
+  },
+  {
+    "term": "yellowfin",
+    "category": "pantry"
+  },
+  {
+    "term": "yellowtail",
+    "category": "seafood"
+  },
+  {
+    "term": "yoghurt",
+    "category": "dairy"
+  },
+  {
+    "term": "yolk",
+    "category": "pantry"
+  },
+  {
+    "term": "yoplait",
+    "category": "pantry"
+  },
+  {
+    "term": "yuca",
+    "category": "pantry"
+  },
+  {
+    "term": "yucca",
+    "category": "pantry"
+  },
+  {
+    "term": "yuzu",
+    "category": "pantry"
+  },
+  {
+    "term": "yuzukosho",
+    "category": "pantry"
+  },
+  {
+    "term": "zaatar",
+    "category": "pantry"
+  },
+  {
+    "term": "zest",
+    "category": "pantry"
+  },
+  {
+    "term": "zinfandel",
+    "category": "beverage"
+  },
+  {
+    "term": "ziti",
+    "category": "pantry"
+  },
+  {
+    "term": "zucchini",
+    "category": "produce"
+  }
+]
