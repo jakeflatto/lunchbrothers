@@ -30,7 +30,7 @@ export const getRhymesForBand = async (bandName) => {
   if (!normalized) return {};
 
   const words = [...new Set(normalized.split(' ').map(normalizeWord).filter(Boolean))];
-  const singularWords = [...new Set(words.map(singularize))];
+  const singularWords = [...new Set(words.map((word) => singularize(word)))];
   const entries = await Promise.allSettled(singularWords.map(async (singular) => {
     const rhymes = await getRhymeWords(singular);
     return [singular, rhymes];

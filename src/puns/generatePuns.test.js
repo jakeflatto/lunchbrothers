@@ -1,5 +1,6 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import { generateCompoundPuns, generateHomophonicPuns, normalizeBandName } from './generatePuns.js';
+import { getRhymesForBand } from './rhymeService.js';
 
 describe('pun generator', () => {
   it('normalizes band names', () => {
@@ -20,7 +21,30 @@ describe('pun generator', () => {
     expect(puns).toHaveLength(1);
   });
 
+  it('replaces a rhyming word in the middle of a band name', () => {
+    const puns = generateHomophonicPuns('The Dear Hunter', { dear: ['beer'] });
+    expect(puns).toContain('The Beer Hunter');
+  });
+
   it('returns no compound match for a one-word band', () => {
     expect(generateCompoundPuns('Radiohead')).toEqual([]);
+  });
+
+  it('requests rhyme groups for every word in a band name', async () => {
+    const fetchMock = vi.fn(async (url) => ({
+      ok: true,
+      json: async () => url.includes('dear')
+        ? [{ word: 'beer' }]
+        : [{ word: 'cheer' }],
+    }));
+    vi.stubGlobal('fetch', fetchMock);
+
+    const rhymeGroups = await getRhymesForBand('The Dear Hunter');
+
+    expect(rhymeGroups).toHaveProperty('the');
+    expect(rhymeGroups).toHaveProperty('dear');
+    expect(rhymeGroups.dear).toContain('beer');
+    expect(rhymeGroups).toHaveProperty('hunter');
+    vi.unstubAllGlobals();
   });
 });
