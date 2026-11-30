@@ -52,6 +52,23 @@ export const generateHomophonicPuns = (bandName, rhymeGroups) => {
     const isPlural = singular !== originalWord;
     const rhymes = rhymeGroups[singular] || [];
 
+    if (singular.length >= 3) {
+      for (const foodTerm of foodTerms) {
+        const matchesStartsWith = foodTerm.startsWith(singular);
+        const matchesEndsWith = foodTerm.endsWith(singular);
+
+        if (
+          !foodTerm.includes(' ') &&
+          foodTerm !== singular &&
+          (matchesStartsWith || matchesEndsWith)
+        ) {
+          const words = [...originalWords];
+          words[index] = isPlural ? pluralize(foodTerm) : foodTerm;
+          homophonicPuns.push(titleCase(words.join(' ')));
+        }
+      }
+    }
+
     for (const rhyme of rhymes) {
       if (!foodTerms.has(rhyme.toLowerCase())) continue;
 

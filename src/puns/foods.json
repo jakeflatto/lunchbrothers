@@ -12,6 +12,10 @@
     "category": "pantry"
   },
   {
+    "term": "abiyuch",
+    "category": "produce"
+  },
+  {
     "term": "absinthe",
     "category": "pantry"
   },
@@ -24,6 +28,14 @@
     "category": "pantry"
   },
   {
+    "term": "acerola",
+    "category": "produce"
+  },
+  {
+    "term": "acerola juice",
+    "category": "produce"
+  },
+  {
     "term": "achiote",
     "category": "pantry"
   },
@@ -32,12 +44,24 @@
     "category": "pantry"
   },
   {
+    "term": "acorn stew",
+    "category": "dish"
+  },
+  {
     "term": "adobo",
     "category": "pantry"
   },
   {
     "term": "agar",
     "category": "pantry"
+  },
+  {
+    "term": "agave",
+    "category": "dish"
+  },
+  {
+    "term": "agutuk",
+    "category": "dish"
   },
   {
     "term": "ahi",
@@ -64,12 +88,24 @@
     "category": "pantry"
   },
   {
+    "term": "alcoholic beverage",
+    "category": "beverage"
+  },
+  {
+    "term": "alcoholic beverages",
+    "category": "beverage"
+  },
+  {
     "term": "ale",
     "category": "pantry"
   },
   {
     "term": "aleppo",
     "category": "pantry"
+  },
+  {
+    "term": "alfalfa seeds",
+    "category": "produce"
   },
   {
     "term": "allspice",
@@ -86,6 +122,14 @@
   {
     "term": "amaranth",
     "category": "pantry"
+  },
+  {
+    "term": "amaranth grain",
+    "category": "grain"
+  },
+  {
+    "term": "amaranth leaves",
+    "category": "produce"
   },
   {
     "term": "amaretti",
@@ -124,7 +168,15 @@
     "category": "pantry"
   },
   {
+    "term": "andrea s",
+    "category": "dish"
+  },
+  {
     "term": "angu",
+    "category": "pantry"
+  },
+  {
+    "term": "animal fat",
     "category": "pantry"
   },
   {
@@ -152,12 +204,32 @@
     "category": "pantry"
   },
   {
+    "term": "apple juice",
+    "category": "produce"
+  },
+  {
+    "term": "applebee s",
+    "category": "dish"
+  },
+  {
+    "term": "apples",
+    "category": "produce"
+  },
+  {
     "term": "applesauce",
     "category": "pantry"
   },
   {
     "term": "apricot",
     "category": "pantry"
+  },
+  {
+    "term": "apricot nectar",
+    "category": "produce"
+  },
+  {
+    "term": "apricots",
+    "category": "produce"
   },
   {
     "term": "aquavit",
@@ -172,6 +244,10 @@
     "category": "pantry"
   },
   {
+    "term": "arby s",
+    "category": "dish"
+  },
+  {
     "term": "arhar",
     "category": "pantry"
   },
@@ -180,12 +256,24 @@
     "category": "pantry"
   },
   {
+    "term": "arrowhead",
+    "category": "produce"
+  },
+  {
     "term": "arrowroot",
     "category": "pantry"
   },
   {
+    "term": "arrowroot flour",
+    "category": "grain"
+  },
+  {
     "term": "artichoke",
     "category": "pantry"
+  },
+  {
+    "term": "artichokes",
+    "category": "produce"
   },
   {
     "term": "arugula",
@@ -202,6 +290,10 @@
   {
     "term": "asafoetida",
     "category": "pantry"
+  },
+  {
+    "term": "ascidians",
+    "category": "dish"
   },
   {
     "term": "asiago",
@@ -232,6 +324,14 @@
     "category": "produce"
   },
   {
+    "term": "avocados",
+    "category": "produce"
+  },
+  {
+    "term": "babyfood",
+    "category": "pantry"
+  },
+  {
     "term": "bacardi",
     "category": "pantry"
   },
@@ -240,19 +340,43 @@
     "category": "meat"
   },
   {
+    "term": "bacon bits",
+    "category": "produce"
+  },
+  {
     "term": "bagel",
     "category": "pantry"
+  },
+  {
+    "term": "bagels",
+    "category": "dish"
   },
   {
     "term": "baguette",
     "category": "pantry"
   },
   {
+    "term": "baking chocolate",
+    "category": "sweet"
+  },
+  {
     "term": "balm",
     "category": "pantry"
   },
   {
+    "term": "balsam-pear",
+    "category": "produce"
+  },
+  {
+    "term": "bamboo shoots",
+    "category": "produce"
+  },
+  {
     "term": "banana",
+    "category": "produce"
+  },
+  {
+    "term": "bananas",
     "category": "produce"
   },
   {
@@ -264,8 +388,20 @@
     "category": "pantry"
   },
   {
+    "term": "banquet",
+    "category": "dish"
+  },
+  {
+    "term": "baobab powder",
+    "category": "produce"
+  },
+  {
     "term": "barbecue",
     "category": "sauce"
+  },
+  {
+    "term": "barbecue loaf",
+    "category": "meat"
   },
   {
     "term": "barilla",
@@ -273,6 +409,10 @@
   },
   {
     "term": "barley",
+    "category": "grain"
+  },
+  {
+    "term": "barley malt flour",
     "category": "grain"
   },
   {
@@ -308,6 +448,10 @@
     "category": "produce"
   },
   {
+    "term": "beans",
+    "category": "produce"
+  },
+  {
     "term": "beansprout",
     "category": "pantry"
   },
@@ -328,12 +472,36 @@
     "category": "meat"
   },
   {
+    "term": "beef composite",
+    "category": "meat"
+  },
+  {
+    "term": "beef pot pie",
+    "category": "dish"
+  },
+  {
+    "term": "beef stew",
+    "category": "dish"
+  },
+  {
     "term": "beer",
     "category": "beverage"
   },
   {
+    "term": "beerwurst",
+    "category": "meat"
+  },
+  {
     "term": "beet",
     "category": "pantry"
+  },
+  {
+    "term": "beet greens",
+    "category": "produce"
+  },
+  {
+    "term": "beets",
+    "category": "produce"
   },
   {
     "term": "belacan",
@@ -342,6 +510,14 @@
   {
     "term": "berry",
     "category": "sweet"
+  },
+  {
+    "term": "beverage",
+    "category": "dairy"
+  },
+  {
+    "term": "beverages",
+    "category": "beverage"
   },
   {
     "term": "bhaji",
@@ -372,6 +548,14 @@
     "category": "dish"
   },
   {
+    "term": "biscuits",
+    "category": "dish"
+  },
+  {
+    "term": "bison",
+    "category": "meat"
+  },
+  {
     "term": "bisquick",
     "category": "pantry"
   },
@@ -388,12 +572,28 @@
     "category": "produce"
   },
   {
+    "term": "blackberries",
+    "category": "dish"
+  },
+  {
     "term": "blackberry",
     "category": "sweet"
   },
   {
+    "term": "blackberry juice",
+    "category": "produce"
+  },
+  {
     "term": "blood",
     "category": "pantry"
+  },
+  {
+    "term": "blood sausage",
+    "category": "meat"
+  },
+  {
+    "term": "blueberries",
+    "category": "dish"
   },
   {
     "term": "blueberry",
@@ -406,6 +606,10 @@
   {
     "term": "bocconcini",
     "category": "pantry"
+  },
+  {
+    "term": "bockwurst",
+    "category": "meat"
   },
   {
     "term": "bolillo",
@@ -452,6 +656,10 @@
     "category": "pantry"
   },
   {
+    "term": "boysenberries",
+    "category": "produce"
+  },
+  {
     "term": "boysenberry",
     "category": "pantry"
   },
@@ -472,6 +680,10 @@
     "category": "meat"
   },
   {
+    "term": "braunschweiger",
+    "category": "meat"
+  },
+  {
     "term": "bread",
     "category": "grain"
   },
@@ -482,6 +694,14 @@
   {
     "term": "breadstick",
     "category": "pantry"
+  },
+  {
+    "term": "breakfast bar",
+    "category": "sweet"
+  },
+  {
+    "term": "breakfast bars",
+    "category": "sweet"
   },
   {
     "term": "breast",
@@ -508,7 +728,15 @@
     "category": "pantry"
   },
   {
+    "term": "broadbeans",
+    "category": "produce"
+  },
+  {
     "term": "broccoli",
+    "category": "produce"
+  },
+  {
+    "term": "broccoli raab",
     "category": "produce"
   },
   {
@@ -536,6 +764,10 @@
     "category": "pantry"
   },
   {
+    "term": "brussels sprouts",
+    "category": "produce"
+  },
+  {
     "term": "btarde",
     "category": "pantry"
   },
@@ -546,6 +778,14 @@
   {
     "term": "buckwheat",
     "category": "pantry"
+  },
+  {
+    "term": "buckwheat flour",
+    "category": "grain"
+  },
+  {
+    "term": "buckwheat groats",
+    "category": "grain"
   },
   {
     "term": "budweiser",
@@ -572,7 +812,15 @@
     "category": "pantry"
   },
   {
+    "term": "burdock root",
+    "category": "produce"
+  },
+  {
     "term": "burger",
+    "category": "dish"
+  },
+  {
+    "term": "burger king",
     "category": "dish"
   },
   {
@@ -584,8 +832,24 @@
     "category": "pantry"
   },
   {
+    "term": "burrito",
+    "category": "dish"
+  },
+  {
     "term": "butter",
     "category": "dairy"
+  },
+  {
+    "term": "butter oil",
+    "category": "dairy"
+  },
+  {
+    "term": "butter replacement",
+    "category": "pantry"
+  },
+  {
+    "term": "butterbur",
+    "category": "produce"
   },
   {
     "term": "buttermilk",
@@ -664,6 +928,30 @@
     "category": "pantry"
   },
   {
+    "term": "campbell s",
+    "category": "dish"
+  },
+  {
+    "term": "campbell s chunky",
+    "category": "dish"
+  },
+  {
+    "term": "canada goose",
+    "category": "meat"
+  },
+  {
+    "term": "canadian bacon",
+    "category": "meat"
+  },
+  {
+    "term": "candied fruit",
+    "category": "produce"
+  },
+  {
+    "term": "candies",
+    "category": "sweet"
+  },
+  {
     "term": "candlenut",
     "category": "pantry"
   },
@@ -698,6 +986,10 @@
   {
     "term": "caper",
     "category": "pantry"
+  },
+  {
+    "term": "capers",
+    "category": "spice"
   },
   {
     "term": "capicola",
@@ -736,6 +1028,10 @@
     "category": "pantry"
   },
   {
+    "term": "carbonated beverage",
+    "category": "beverage"
+  },
+  {
     "term": "cardamom",
     "category": "spice"
   },
@@ -748,12 +1044,24 @@
     "category": "pantry"
   },
   {
+    "term": "caribou",
+    "category": "dish"
+  },
+  {
+    "term": "carissa",
+    "category": "produce"
+  },
+  {
     "term": "carnation",
     "category": "pantry"
   },
   {
     "term": "carnita",
     "category": "pantry"
+  },
+  {
+    "term": "carob flour",
+    "category": "produce"
   },
   {
     "term": "carp",
@@ -765,6 +1073,14 @@
   },
   {
     "term": "carrot",
+    "category": "produce"
+  },
+  {
+    "term": "carrot juice",
+    "category": "produce"
+  },
+  {
+    "term": "carrots",
     "category": "produce"
   },
   {
@@ -790,6 +1106,10 @@
   {
     "term": "catsup",
     "category": "pantry"
+  },
+  {
+    "term": "cattail",
+    "category": "dish"
   },
   {
     "term": "cauliflower",
@@ -820,11 +1140,27 @@
     "category": "spice"
   },
   {
+    "term": "celeriac",
+    "category": "produce"
+  },
+  {
     "term": "celery",
     "category": "produce"
   },
   {
+    "term": "celtuce",
+    "category": "produce"
+  },
+  {
     "term": "cereal",
+    "category": "grain"
+  },
+  {
+    "term": "cereals",
+    "category": "grain"
+  },
+  {
+    "term": "cereals ready-to-eat",
     "category": "grain"
   },
   {
@@ -868,12 +1204,44 @@
     "category": "dairy"
   },
   {
+    "term": "cheese food",
+    "category": "dairy"
+  },
+  {
+    "term": "cheese sauce",
+    "category": "dairy"
+  },
+  {
+    "term": "cheese spread",
+    "category": "dairy"
+  },
+  {
+    "term": "cheese substitute",
+    "category": "dairy"
+  },
+  {
+    "term": "cheesefurter",
+    "category": "meat"
+  },
+  {
     "term": "chenpi",
     "category": "pantry"
   },
   {
+    "term": "cherimoya",
+    "category": "produce"
+  },
+  {
+    "term": "cherries",
+    "category": "produce"
+  },
+  {
     "term": "cherry",
     "category": "sweet"
+  },
+  {
+    "term": "cherry juice",
+    "category": "produce"
   },
   {
     "term": "chervil",
@@ -884,6 +1252,10 @@
     "category": "produce"
   },
   {
+    "term": "chewing gum",
+    "category": "sweet"
+  },
+  {
     "term": "chianti",
     "category": "pantry"
   },
@@ -892,19 +1264,71 @@
     "category": "pantry"
   },
   {
+    "term": "chick-fil-a",
+    "category": "dish"
+  },
+  {
     "term": "chicken",
     "category": "meat"
+  },
+  {
+    "term": "chicken breast",
+    "category": "meat"
+  },
+  {
+    "term": "chicken breast tenders",
+    "category": "meat"
+  },
+  {
+    "term": "chicken patty",
+    "category": "meat"
+  },
+  {
+    "term": "chicken pot pie",
+    "category": "dish"
+  },
+  {
+    "term": "chicken spread",
+    "category": "meat"
+  },
+  {
+    "term": "chicken tenders",
+    "category": "dish"
   },
   {
     "term": "chickpea",
     "category": "pantry"
   },
   {
+    "term": "chickpea flour",
+    "category": "produce"
+  },
+  {
+    "term": "chickpeas",
+    "category": "produce"
+  },
+  {
     "term": "chicory",
     "category": "pantry"
   },
   {
+    "term": "chicory greens",
+    "category": "produce"
+  },
+  {
+    "term": "chicory roots",
+    "category": "produce"
+  },
+  {
     "term": "chiffonade",
+    "category": "pantry"
+  },
+  {
+    "term": "chilchen",
+    "category": "dish"
+  },
+  {
+    "term": "child formula",
     "category": "pantry"
   },
   {
@@ -936,6 +1360,10 @@
     "category": "spice"
   },
   {
+    "term": "chiton",
+    "category": "dish"
+  },
+  {
     "term": "chitterling",
     "category": "pantry"
   },
@@ -944,12 +1372,24 @@
     "category": "herb"
   },
   {
+    "term": "chives",
+    "category": "produce"
+  },
+  {
     "term": "cho-cho",
     "category": "pantry"
   },
   {
     "term": "chocolate",
     "category": "sweet"
+  },
+  {
+    "term": "chocolate-flavored hazelnut spread",
+    "category": "sweet"
+  },
+  {
+    "term": "chokecherries",
+    "category": "dish"
   },
   {
     "term": "chopmeat",
@@ -970,6 +1410,10 @@
   {
     "term": "chrysanthemum",
     "category": "pantry"
+  },
+  {
+    "term": "chrysanthemum leaves",
+    "category": "produce"
   },
   {
     "term": "chuck",
@@ -1004,6 +1448,10 @@
     "category": "spice"
   },
   {
+    "term": "cinnamon buns",
+    "category": "dish"
+  },
+  {
     "term": "cipollini",
     "category": "pantry"
   },
@@ -1028,6 +1476,18 @@
     "category": "pantry"
   },
   {
+    "term": "clementines",
+    "category": "produce"
+  },
+  {
+    "term": "clif z bar",
+    "category": "pantry"
+  },
+  {
+    "term": "cloudberries",
+    "category": "dish"
+  },
+  {
     "term": "clove",
     "category": "spice"
   },
@@ -1040,12 +1500,20 @@
     "category": "pantry"
   },
   {
+    "term": "cockles",
+    "category": "dish"
+  },
+  {
     "term": "coco",
     "category": "pantry"
   },
   {
     "term": "cocoa",
     "category": "pantry"
+  },
+  {
+    "term": "cocoa mix",
+    "category": "beverage"
   },
   {
     "term": "coconut",
@@ -1088,6 +1556,10 @@
     "category": "pantry"
   },
   {
+    "term": "collards",
+    "category": "produce"
+  },
+  {
     "term": "comino",
     "category": "pantry"
   },
@@ -1116,15 +1588,47 @@
     "category": "pantry"
   },
   {
+    "term": "continental mills",
+    "category": "dish"
+  },
+  {
     "term": "cookie",
     "category": "pantry"
+  },
+  {
+    "term": "cookies",
+    "category": "dish"
   },
   {
     "term": "coriander",
     "category": "herb"
   },
   {
+    "term": "coriander leaves",
+    "category": "produce"
+  },
+  {
     "term": "corn",
+    "category": "produce"
+  },
+  {
+    "term": "corn bran",
+    "category": "grain"
+  },
+  {
+    "term": "corn dogs",
+    "category": "dish"
+  },
+  {
+    "term": "corn flour",
+    "category": "grain"
+  },
+  {
+    "term": "corn grain",
+    "category": "grain"
+  },
+  {
+    "term": "corn pudding",
     "category": "produce"
   },
   {
@@ -1134,6 +1638,10 @@
   {
     "term": "cornbread",
     "category": "pantry"
+  },
+  {
+    "term": "corned beef loaf",
+    "category": "meat"
   },
   {
     "term": "cornflake",
@@ -1152,6 +1660,14 @@
     "category": "grain"
   },
   {
+    "term": "cornsalad",
+    "category": "produce"
+  },
+  {
+    "term": "cornstarch",
+    "category": "grain"
+  },
+  {
     "term": "cotija",
     "category": "pantry"
   },
@@ -1164,12 +1680,20 @@
     "category": "grain"
   },
   {
+    "term": "cowpeas",
+    "category": "produce"
+  },
+  {
     "term": "crab",
     "category": "pantry"
   },
   {
     "term": "crabapple",
     "category": "pantry"
+  },
+  {
+    "term": "crabapples",
+    "category": "produce"
   },
   {
     "term": "crabmeat",
@@ -1180,8 +1704,40 @@
     "category": "pantry"
   },
   {
+    "term": "cracker barrel",
+    "category": "dish"
+  },
+  {
+    "term": "crackers",
+    "category": "dish"
+  },
+  {
+    "term": "cranberries",
+    "category": "dish"
+  },
+  {
     "term": "cranberry",
     "category": "pantry"
+  },
+  {
+    "term": "cranberry juice",
+    "category": "produce"
+  },
+  {
+    "term": "cranberry juice blend",
+    "category": "produce"
+  },
+  {
+    "term": "cranberry juice cocktail",
+    "category": "beverage"
+  },
+  {
+    "term": "cranberry sauce",
+    "category": "produce"
+  },
+  {
+    "term": "cranberry-orange relish",
+    "category": "produce"
   },
   {
     "term": "crawfish",
@@ -1194,6 +1750,22 @@
   {
     "term": "cream",
     "category": "dairy"
+  },
+  {
+    "term": "cream puff",
+    "category": "dish"
+  },
+  {
+    "term": "cream puff shell",
+    "category": "dish"
+  },
+  {
+    "term": "cream substitute",
+    "category": "dairy"
+  },
+  {
+    "term": "creamy dressing",
+    "category": "pantry"
   },
   {
     "term": "crema",
@@ -1212,6 +1784,10 @@
     "category": "pantry"
   },
   {
+    "term": "cress",
+    "category": "produce"
+  },
+  {
     "term": "crisco",
     "category": "pantry"
   },
@@ -1224,6 +1800,10 @@
     "category": "pantry"
   },
   {
+    "term": "croissants",
+    "category": "dish"
+  },
+  {
     "term": "crosswise",
     "category": "pantry"
   },
@@ -1234,6 +1814,10 @@
   {
     "term": "crouton",
     "category": "pantry"
+  },
+  {
+    "term": "croutons",
+    "category": "dish"
   },
   {
     "term": "crumb",
@@ -1252,8 +1836,16 @@
     "category": "pantry"
   },
   {
+    "term": "crunchmaster",
+    "category": "dish"
+  },
+  {
     "term": "crust",
     "category": "pantry"
+  },
+  {
+    "term": "crustaceans",
+    "category": "seafood"
   },
   {
     "term": "cucumber",
@@ -1292,12 +1884,20 @@
     "category": "pantry"
   },
   {
+    "term": "currants",
+    "category": "produce"
+  },
+  {
     "term": "curry",
     "category": "spice"
   },
   {
     "term": "custard",
     "category": "pantry"
+  },
+  {
+    "term": "custard-apple",
+    "category": "produce"
   },
   {
     "term": "cutlet",
@@ -1328,8 +1928,16 @@
     "category": "pantry"
   },
   {
+    "term": "dandelion greens",
+    "category": "produce"
+  },
+  {
     "term": "dangmyun",
     "category": "pantry"
+  },
+  {
+    "term": "danish pastry",
+    "category": "dish"
   },
   {
     "term": "dasheen",
@@ -1344,12 +1952,36 @@
     "category": "pantry"
   },
   {
+    "term": "dates",
+    "category": "produce"
+  },
+  {
+    "term": "deer",
+    "category": "dish"
+  },
+  {
     "term": "demi-glace",
     "category": "pantry"
   },
   {
+    "term": "denny s",
+    "category": "dish"
+  },
+  {
+    "term": "dessert topping",
+    "category": "dairy"
+  },
+  {
+    "term": "desserts",
+    "category": "sweet"
+  },
+  {
     "term": "dhal",
     "category": "pantry"
+  },
+  {
+    "term": "digiorno pizza",
+    "category": "dish"
   },
   {
     "term": "dijon",
@@ -1360,12 +1992,24 @@
     "category": "spice"
   },
   {
+    "term": "dill weed",
+    "category": "spice"
+  },
+  {
     "term": "dillweed",
     "category": "pantry"
   },
   {
+    "term": "dip",
+    "category": "dish"
+  },
+  {
     "term": "ditalini",
     "category": "pantry"
+  },
+  {
+    "term": "dock",
+    "category": "produce"
   },
   {
     "term": "doenzang",
@@ -1382,6 +2026,14 @@
   {
     "term": "dough",
     "category": "grain"
+  },
+  {
+    "term": "doughnuts",
+    "category": "dish"
+  },
+  {
+    "term": "dove",
+    "category": "meat"
   },
   {
     "term": "drambuie",
@@ -1408,6 +2060,14 @@
     "category": "pantry"
   },
   {
+    "term": "drumstick leaves",
+    "category": "produce"
+  },
+  {
+    "term": "drumstick pods",
+    "category": "produce"
+  },
+  {
     "term": "duck",
     "category": "meat"
   },
@@ -1420,12 +2080,20 @@
     "category": "pantry"
   },
   {
+    "term": "dulce de leche",
+    "category": "dairy"
+  },
+  {
     "term": "dulong",
     "category": "pantry"
   },
   {
     "term": "dumpling",
     "category": "dish"
+  },
+  {
+    "term": "durian",
+    "category": "produce"
   },
   {
     "term": "duxelle",
@@ -1452,12 +2120,36 @@
     "category": "pantry"
   },
   {
+    "term": "egg custards",
+    "category": "sweet"
+  },
+  {
+    "term": "egg rolls",
+    "category": "dish"
+  },
+  {
+    "term": "egg substitute",
+    "category": "dairy"
+  },
+  {
     "term": "eggnog",
     "category": "pantry"
   },
   {
     "term": "eggplant",
     "category": "produce"
+  },
+  {
+    "term": "eggs",
+    "category": "dairy"
+  },
+  {
+    "term": "elderberries",
+    "category": "produce"
+  },
+  {
+    "term": "elk",
+    "category": "dish"
   },
   {
     "term": "emmenthal",
@@ -1468,6 +2160,10 @@
     "category": "pantry"
   },
   {
+    "term": "emu",
+    "category": "meat"
+  },
+  {
     "term": "enchilada",
     "category": "dish"
   },
@@ -1476,12 +2172,20 @@
     "category": "pantry"
   },
   {
+    "term": "english muffins",
+    "category": "dish"
+  },
+  {
     "term": "enokitake",
     "category": "pantry"
   },
   {
     "term": "epazote",
     "category": "herb"
+  },
+  {
+    "term": "eppaw",
+    "category": "produce"
   },
   {
     "term": "erythritol",
@@ -1532,6 +2236,14 @@
     "category": "pantry"
   },
   {
+    "term": "fast food",
+    "category": "dish"
+  },
+  {
+    "term": "fast foods",
+    "category": "dish"
+  },
+  {
     "term": "fat",
     "category": "pantry"
   },
@@ -1542,6 +2254,10 @@
   {
     "term": "fedelini",
     "category": "pantry"
+  },
+  {
+    "term": "feijoa",
+    "category": "produce"
   },
   {
     "term": "fennel",
@@ -1564,11 +2280,19 @@
     "category": "pantry"
   },
   {
+    "term": "fiddlehead ferns",
+    "category": "produce"
+  },
+  {
     "term": "fideo",
     "category": "pantry"
   },
   {
     "term": "fig",
+    "category": "produce"
+  },
+  {
+    "term": "figs",
     "category": "produce"
   },
   {
@@ -1600,8 +2324,20 @@
     "category": "condiment"
   },
   {
+    "term": "fireweed",
+    "category": "dish"
+  },
+  {
     "term": "fish",
     "category": "seafood"
+  },
+  {
+    "term": "fish broth",
+    "category": "dish"
+  },
+  {
+    "term": "fish oil",
+    "category": "pantry"
   },
   {
     "term": "fishcake",
@@ -1664,6 +2400,10 @@
     "category": "pantry"
   },
   {
+    "term": "formulated bar",
+    "category": "sweet"
+  },
+  {
     "term": "fowl",
     "category": "pantry"
   },
@@ -1688,8 +2428,16 @@
     "category": "pantry"
   },
   {
+    "term": "french toast",
+    "category": "dish"
+  },
+  {
     "term": "fresca",
     "category": "pantry"
+  },
+  {
+    "term": "frijoles rojos volteados",
+    "category": "produce"
   },
   {
     "term": "frisee",
@@ -1704,11 +2452,19 @@
     "category": "pantry"
   },
   {
+    "term": "frog legs",
+    "category": "seafood"
+  },
+  {
     "term": "frond",
     "category": "pantry"
   },
   {
     "term": "frosting",
+    "category": "sweet"
+  },
+  {
+    "term": "frostings",
     "category": "sweet"
   },
   {
@@ -1720,12 +2476,40 @@
     "category": "produce"
   },
   {
+    "term": "fruit butters",
+    "category": "sweet"
+  },
+  {
+    "term": "fruit cocktail",
+    "category": "produce"
+  },
+  {
+    "term": "fruit juice smoothie",
+    "category": "produce"
+  },
+  {
+    "term": "fruit salad",
+    "category": "produce"
+  },
+  {
+    "term": "fruit syrup",
+    "category": "sweet"
+  },
+  {
     "term": "fruitcake",
     "category": "pantry"
   },
   {
+    "term": "frybread",
+    "category": "dish"
+  },
+  {
     "term": "fryer",
     "category": "pantry"
+  },
+  {
+    "term": "fungi",
+    "category": "produce"
   },
   {
     "term": "furikake",
@@ -1764,12 +2548,24 @@
     "category": "produce"
   },
   {
+    "term": "garlic bread",
+    "category": "dish"
+  },
+  {
     "term": "garnish",
     "category": "pantry"
   },
   {
     "term": "gelatin",
     "category": "pantry"
+  },
+  {
+    "term": "gelatin desserts",
+    "category": "sweet"
+  },
+  {
+    "term": "gelatins",
+    "category": "sweet"
   },
   {
     "term": "gelato",
@@ -1782,6 +2578,10 @@
   {
     "term": "genoise",
     "category": "pantry"
+  },
+  {
+    "term": "george weston bakeries",
+    "category": "dish"
   },
   {
     "term": "ghee",
@@ -1808,6 +2608,10 @@
     "category": "spice"
   },
   {
+    "term": "ginger root",
+    "category": "produce"
+  },
+  {
     "term": "gingerroot",
     "category": "pantry"
   },
@@ -1832,6 +2636,10 @@
     "category": "pantry"
   },
   {
+    "term": "glutino",
+    "category": "dish"
+  },
+  {
     "term": "gnocchi",
     "category": "grain"
   },
@@ -1842,6 +2650,10 @@
   {
     "term": "gochugaru",
     "category": "pantry"
+  },
+  {
+    "term": "goji berries",
+    "category": "produce"
   },
   {
     "term": "goma",
@@ -1856,6 +2668,10 @@
     "category": "pantry"
   },
   {
+    "term": "gooseberries",
+    "category": "produce"
+  },
+  {
     "term": "gooseberry",
     "category": "pantry"
   },
@@ -1866,6 +2682,10 @@
   {
     "term": "gouda",
     "category": "pantry"
+  },
+  {
+    "term": "gourd",
+    "category": "produce"
   },
   {
     "term": "grain",
@@ -1888,12 +2708,32 @@
     "category": "pantry"
   },
   {
+    "term": "granola bar",
+    "category": "sweet"
+  },
+  {
     "term": "grape",
     "category": "sweet"
   },
   {
+    "term": "grape juice",
+    "category": "produce"
+  },
+  {
+    "term": "grape leaves",
+    "category": "produce"
+  },
+  {
     "term": "grapefruit",
     "category": "pantry"
+  },
+  {
+    "term": "grapefruit juice",
+    "category": "produce"
+  },
+  {
+    "term": "grapes",
+    "category": "produce"
   },
   {
     "term": "grappa",
@@ -1932,6 +2772,10 @@
     "category": "pantry"
   },
   {
+    "term": "groundcherries",
+    "category": "produce"
+  },
+  {
     "term": "groundnut",
     "category": "pantry"
   },
@@ -1952,6 +2796,10 @@
     "category": "pantry"
   },
   {
+    "term": "guanabana nectar",
+    "category": "produce"
+  },
+  {
     "term": "guanciale",
     "category": "pantry"
   },
@@ -1960,8 +2808,28 @@
     "category": "pantry"
   },
   {
+    "term": "guava nectar",
+    "category": "produce"
+  },
+  {
+    "term": "guava sauce",
+    "category": "produce"
+  },
+  {
+    "term": "guavas",
+    "category": "produce"
+  },
+  {
+    "term": "guinea hen",
+    "category": "meat"
+  },
+  {
     "term": "gumbo",
     "category": "pantry"
+  },
+  {
+    "term": "gums",
+    "category": "sweet"
   },
   {
     "term": "gyoza",
@@ -2000,6 +2868,10 @@
     "category": "meat"
   },
   {
+    "term": "ham salad spread",
+    "category": "meat"
+  },
+  {
     "term": "hamachi",
     "category": "pantry"
   },
@@ -2028,8 +2900,24 @@
     "category": "pantry"
   },
   {
+    "term": "hazelnuts",
+    "category": "dish"
+  },
+  {
+    "term": "headcheese",
+    "category": "meat"
+  },
+  {
+    "term": "hearts of palm",
+    "category": "produce"
+  },
+  {
     "term": "heeng",
     "category": "pantry"
+  },
+  {
+    "term": "heinz",
+    "category": "dish"
   },
   {
     "term": "hen",
@@ -2060,12 +2948,28 @@
     "category": "pantry"
   },
   {
+    "term": "honey roll sausage",
+    "category": "meat"
+  },
+  {
     "term": "honeydew",
     "category": "pantry"
   },
   {
     "term": "hop",
     "category": "pantry"
+  },
+  {
+    "term": "hormel",
+    "category": "meat"
+  },
+  {
+    "term": "hormel always tender",
+    "category": "meat"
+  },
+  {
+    "term": "horned melon",
+    "category": "produce"
   },
   {
     "term": "horseradish",
@@ -2076,7 +2980,15 @@
     "category": "pantry"
   },
   {
+    "term": "hot pockets",
+    "category": "dish"
+  },
+  {
     "term": "hotdog",
+    "category": "dish"
+  },
+  {
+    "term": "huckleberries",
     "category": "dish"
   },
   {
@@ -2092,6 +3004,26 @@
     "category": "pantry"
   },
   {
+    "term": "hummus",
+    "category": "produce"
+  },
+  {
+    "term": "hungry man",
+    "category": "dish"
+  },
+  {
+    "term": "hush puppies",
+    "category": "dish"
+  },
+  {
+    "term": "hyacinth beans",
+    "category": "produce"
+  },
+  {
+    "term": "hyacinth-beans",
+    "category": "produce"
+  },
+  {
     "term": "hyssop",
     "category": "pantry"
   },
@@ -2102,6 +3034,30 @@
   {
     "term": "ice",
     "category": "pantry"
+  },
+  {
+    "term": "ice cream",
+    "category": "dairy"
+  },
+  {
+    "term": "ice cream bar",
+    "category": "dairy"
+  },
+  {
+    "term": "ice cream cone",
+    "category": "dairy"
+  },
+  {
+    "term": "ice cream cones",
+    "category": "dish"
+  },
+  {
+    "term": "ice cream sandwich",
+    "category": "dairy"
+  },
+  {
+    "term": "ice creams",
+    "category": "sweet"
   },
   {
     "term": "iceberg",
@@ -2117,6 +3073,18 @@
   },
   {
     "term": "ikura",
+    "category": "pantry"
+  },
+  {
+    "term": "imitation cheese",
+    "category": "dairy"
+  },
+  {
+    "term": "incaparina",
+    "category": "grain"
+  },
+  {
+    "term": "infant formula",
     "category": "pantry"
   },
   {
@@ -2148,6 +3116,10 @@
     "category": "pantry"
   },
   {
+    "term": "jams",
+    "category": "sweet"
+  },
+  {
     "term": "jarlsberg",
     "category": "pantry"
   },
@@ -2156,8 +3128,16 @@
     "category": "pantry"
   },
   {
+    "term": "java-plum",
+    "category": "produce"
+  },
+  {
     "term": "jeera",
     "category": "spice"
+  },
+  {
+    "term": "jellies",
+    "category": "sweet"
   },
   {
     "term": "jello",
@@ -2168,6 +3148,18 @@
     "category": "pantry"
   },
   {
+    "term": "jellyfish",
+    "category": "seafood"
+  },
+  {
+    "term": "jerusalem-artichokes",
+    "category": "produce"
+  },
+  {
+    "term": "jew s ear",
+    "category": "produce"
+  },
+  {
     "term": "jicama",
     "category": "pantry"
   },
@@ -2176,12 +3168,20 @@
     "category": "pantry"
   },
   {
+    "term": "jimmy dean",
+    "category": "dish"
+  },
+  {
     "term": "juice",
     "category": "beverage"
   },
   {
     "term": "jujube",
     "category": "pantry"
+  },
+  {
+    "term": "jute",
+    "category": "produce"
   },
   {
     "term": "kahla",
@@ -2216,6 +3216,10 @@
     "category": "pantry"
   },
   {
+    "term": "kanpyo",
+    "category": "produce"
+  },
+  {
     "term": "kappa",
     "category": "pantry"
   },
@@ -2244,6 +3248,10 @@
     "category": "pantry"
   },
   {
+    "term": "keebler",
+    "category": "dish"
+  },
+  {
     "term": "keema",
     "category": "pantry"
   },
@@ -2254,6 +3262,10 @@
   {
     "term": "kefir",
     "category": "pantry"
+  },
+  {
+    "term": "keikitos",
+    "category": "dish"
   },
   {
     "term": "kelp",
@@ -2270,6 +3282,10 @@
   {
     "term": "kewra",
     "category": "pantry"
+  },
+  {
+    "term": "kfc",
+    "category": "dish"
   },
   {
     "term": "kha",
@@ -2324,6 +3340,10 @@
     "category": "pantry"
   },
   {
+    "term": "knackwurst",
+    "category": "meat"
+  },
+  {
     "term": "knoblauch",
     "category": "pantry"
   },
@@ -2356,8 +3376,20 @@
     "category": "pantry"
   },
   {
+    "term": "kraft",
+    "category": "dish"
+  },
+  {
+    "term": "kraft foods",
+    "category": "dish"
+  },
+  {
     "term": "kumquat",
     "category": "pantry"
+  },
+  {
+    "term": "kumquats",
+    "category": "produce"
   },
   {
     "term": "ladyfinger",
@@ -2374,6 +3406,10 @@
   {
     "term": "lambrusco",
     "category": "pantry"
+  },
+  {
+    "term": "lambsquarters",
+    "category": "produce"
   },
   {
     "term": "langoustine",
@@ -2412,11 +3448,27 @@
     "category": "pantry"
   },
   {
+    "term": "lean pockets",
+    "category": "dish"
+  },
+  {
+    "term": "leavening agents",
+    "category": "dish"
+  },
+  {
+    "term": "lebanon bologna",
+    "category": "meat"
+  },
+  {
     "term": "lecithin",
     "category": "pantry"
   },
   {
     "term": "leek",
+    "category": "produce"
+  },
+  {
+    "term": "leeks",
     "category": "produce"
   },
   {
@@ -2428,6 +3480,18 @@
     "category": "pantry"
   },
   {
+    "term": "lemon grass",
+    "category": "produce"
+  },
+  {
+    "term": "lemon juice",
+    "category": "produce"
+  },
+  {
+    "term": "lemon peel",
+    "category": "produce"
+  },
+  {
     "term": "lemonade",
     "category": "pantry"
   },
@@ -2436,24 +3500,48 @@
     "category": "produce"
   },
   {
+    "term": "lemons",
+    "category": "produce"
+  },
+  {
     "term": "lentil",
     "category": "pantry"
+  },
+  {
+    "term": "lentils",
+    "category": "produce"
   },
   {
     "term": "lettuce",
     "category": "produce"
   },
   {
+    "term": "light ice cream",
+    "category": "dairy"
+  },
+  {
     "term": "lillet",
     "category": "pantry"
+  },
+  {
+    "term": "lima beans",
+    "category": "produce"
   },
   {
     "term": "lime",
     "category": "pantry"
   },
   {
+    "term": "lime juice",
+    "category": "produce"
+  },
+  {
     "term": "limeade",
     "category": "pantry"
+  },
+  {
+    "term": "limes",
+    "category": "produce"
   },
   {
     "term": "limoncello",
@@ -2500,12 +3588,28 @@
     "category": "beverage"
   },
   {
+    "term": "litchis",
+    "category": "produce"
+  },
+  {
     "term": "liver",
     "category": "pantry"
   },
   {
+    "term": "liver cheese",
+    "category": "meat"
+  },
+  {
+    "term": "liver sausage",
+    "category": "meat"
+  },
+  {
     "term": "liverwurst",
     "category": "pantry"
+  },
+  {
+    "term": "liverwurst spread",
+    "category": "meat"
   },
   {
     "term": "loaf",
@@ -2514,6 +3618,10 @@
   {
     "term": "lobster",
     "category": "pantry"
+  },
+  {
+    "term": "loganberries",
+    "category": "produce"
   },
   {
     "term": "loin",
@@ -2528,12 +3636,40 @@
     "category": "pantry"
   },
   {
+    "term": "longans",
+    "category": "produce"
+  },
+  {
+    "term": "loquats",
+    "category": "produce"
+  },
+  {
+    "term": "lotus root",
+    "category": "produce"
+  },
+  {
     "term": "lox",
     "category": "pantry"
   },
   {
     "term": "lunch",
     "category": "pantry"
+  },
+  {
+    "term": "luncheon sausage",
+    "category": "meat"
+  },
+  {
+    "term": "luncheon slices",
+    "category": "produce"
+  },
+  {
+    "term": "lupins",
+    "category": "produce"
+  },
+  {
+    "term": "luxury loaf",
+    "category": "meat"
   },
   {
     "term": "lychee",
@@ -2584,15 +3720,39 @@
     "category": "pantry"
   },
   {
+    "term": "malabar spinach",
+    "category": "produce"
+  },
+  {
     "term": "malt",
     "category": "pantry"
+  },
+  {
+    "term": "malt beverage",
+    "category": "beverage"
   },
   {
     "term": "maltose",
     "category": "pantry"
   },
   {
+    "term": "mammy-apple",
+    "category": "produce"
+  },
+  {
     "term": "mango",
+    "category": "produce"
+  },
+  {
+    "term": "mango nectar",
+    "category": "produce"
+  },
+  {
+    "term": "mangos",
+    "category": "produce"
+  },
+  {
+    "term": "mangosteen",
     "category": "produce"
   },
   {
@@ -2616,8 +3776,32 @@
     "category": "pantry"
   },
   {
+    "term": "maraschino cherries",
+    "category": "produce"
+  },
+  {
     "term": "margarine",
     "category": "condiment"
+  },
+  {
+    "term": "margarine spread",
+    "category": "pantry"
+  },
+  {
+    "term": "margarine-like",
+    "category": "pantry"
+  },
+  {
+    "term": "margarine-like shortening",
+    "category": "pantry"
+  },
+  {
+    "term": "margarine-like spread",
+    "category": "pantry"
+  },
+  {
+    "term": "margarine-like vegetable-oil spread",
+    "category": "pantry"
   },
   {
     "term": "marinade",
@@ -2648,6 +3832,10 @@
     "category": "sweet"
   },
   {
+    "term": "martha white foods",
+    "category": "dish"
+  },
+  {
     "term": "marzipan",
     "category": "pantry"
   },
@@ -2668,6 +3856,10 @@
     "category": "pantry"
   },
   {
+    "term": "mashu roots",
+    "category": "dish"
+  },
+  {
     "term": "matcha",
     "category": "pantry"
   },
@@ -2680,6 +3872,18 @@
     "category": "condiment"
   },
   {
+    "term": "mayonnaise dressing",
+    "category": "pantry"
+  },
+  {
+    "term": "mcdonald s",
+    "category": "dish"
+  },
+  {
+    "term": "mckee baking",
+    "category": "dish"
+  },
+  {
     "term": "meal",
     "category": "pantry"
   },
@@ -2690,6 +3894,10 @@
   {
     "term": "meatball",
     "category": "dish"
+  },
+  {
+    "term": "meatballs",
+    "category": "produce"
   },
   {
     "term": "meatloaf",
@@ -2706,6 +3914,14 @@
   {
     "term": "melon",
     "category": "pantry"
+  },
+  {
+    "term": "melon balls",
+    "category": "produce"
+  },
+  {
+    "term": "melons",
+    "category": "produce"
   },
   {
     "term": "membrillo",
@@ -2764,12 +3980,32 @@
     "category": "dairy"
   },
   {
+    "term": "milk dessert",
+    "category": "sweet"
+  },
+  {
+    "term": "milk dessert bar",
+    "category": "dairy"
+  },
+  {
+    "term": "milk shakes",
+    "category": "dairy"
+  },
+  {
+    "term": "milk substitutes",
+    "category": "dairy"
+  },
+  {
     "term": "milkfish",
     "category": "pantry"
   },
   {
     "term": "millet",
     "category": "pantry"
+  },
+  {
+    "term": "millet flour",
+    "category": "grain"
   },
   {
     "term": "mincemeat",
@@ -2790,6 +4026,10 @@
   {
     "term": "miso",
     "category": "pantry"
+  },
+  {
+    "term": "mission foods",
+    "category": "dish"
   },
   {
     "term": "miswa",
@@ -2816,6 +4056,14 @@
     "category": "pantry"
   },
   {
+    "term": "molasses",
+    "category": "sweet"
+  },
+  {
+    "term": "mollusks",
+    "category": "seafood"
+  },
+  {
     "term": "monkfish",
     "category": "pantry"
   },
@@ -2840,6 +4088,10 @@
     "category": "pantry"
   },
   {
+    "term": "mori-nu",
+    "category": "produce"
+  },
+  {
     "term": "morsel",
     "category": "pantry"
   },
@@ -2854,6 +4106,22 @@
   {
     "term": "mostarda",
     "category": "pantry"
+  },
+  {
+    "term": "mothbeans",
+    "category": "produce"
+  },
+  {
+    "term": "mother s loaf",
+    "category": "meat"
+  },
+  {
+    "term": "mountain yam",
+    "category": "produce"
+  },
+  {
+    "term": "mouse nuts",
+    "category": "dish"
   },
   {
     "term": "mousse",
@@ -2876,12 +4144,28 @@
     "category": "pantry"
   },
   {
+    "term": "muffins",
+    "category": "dish"
+  },
+  {
+    "term": "mulberries",
+    "category": "produce"
+  },
+  {
     "term": "mullet",
     "category": "pantry"
   },
   {
     "term": "munch",
     "category": "pantry"
+  },
+  {
+    "term": "mung beans",
+    "category": "produce"
+  },
+  {
+    "term": "mungo beans",
+    "category": "produce"
   },
   {
     "term": "muscadet",
@@ -2896,7 +4180,15 @@
     "category": "pantry"
   },
   {
+    "term": "mush",
+    "category": "dish"
+  },
+  {
     "term": "mushroom",
+    "category": "produce"
+  },
+  {
+    "term": "mushrooms",
     "category": "produce"
   },
   {
@@ -2906,6 +4198,14 @@
   {
     "term": "mustard",
     "category": "condiment"
+  },
+  {
+    "term": "mustard greens",
+    "category": "produce"
+  },
+  {
+    "term": "mustard spinach",
+    "category": "produce"
   },
   {
     "term": "mutton",
@@ -2920,6 +4220,18 @@
     "category": "grain"
   },
   {
+    "term": "nabisco",
+    "category": "dish"
+  },
+  {
+    "term": "nance",
+    "category": "produce"
+  },
+  {
+    "term": "naranjilla pulp",
+    "category": "produce"
+  },
+  {
     "term": "nashi",
     "category": "pantry"
   },
@@ -2932,8 +4244,16 @@
     "category": "pantry"
   },
   {
+    "term": "nectarines",
+    "category": "produce"
+  },
+  {
     "term": "neufchtel",
     "category": "pantry"
+  },
+  {
+    "term": "new zealand spinach",
+    "category": "produce"
   },
   {
     "term": "nonpareil",
@@ -2944,8 +4264,16 @@
     "category": "grain"
   },
   {
+    "term": "noodles",
+    "category": "grain"
+  },
+  {
     "term": "nopale",
     "category": "pantry"
+  },
+  {
+    "term": "nopales",
+    "category": "produce"
   },
   {
     "term": "nopalito",
@@ -2968,12 +4296,28 @@
     "category": "spice"
   },
   {
+    "term": "nuts",
+    "category": "produce"
+  },
+  {
     "term": "oat",
+    "category": "grain"
+  },
+  {
+    "term": "oat bran",
+    "category": "grain"
+  },
+  {
+    "term": "oat flour",
     "category": "grain"
   },
   {
     "term": "oatmeal",
     "category": "pantry"
+  },
+  {
+    "term": "oats",
+    "category": "grain"
   },
   {
     "term": "octopus",
@@ -2984,8 +4328,16 @@
     "category": "pantry"
   },
   {
+    "term": "oheloberries",
+    "category": "produce"
+  },
+  {
     "term": "oil",
     "category": "pantry"
+  },
+  {
+    "term": "okara",
+    "category": "produce"
   },
   {
     "term": "okra",
@@ -3000,11 +4352,55 @@
     "category": "pantry"
   },
   {
+    "term": "olive garden",
+    "category": "dish"
+  },
+  {
+    "term": "olive loaf",
+    "category": "meat"
+  },
+  {
+    "term": "olives",
+    "category": "produce"
+  },
+  {
+    "term": "on the border",
+    "category": "dish"
+  },
+  {
     "term": "onion",
     "category": "produce"
   },
   {
+    "term": "onion rings",
+    "category": "produce"
+  },
+  {
+    "term": "onions",
+    "category": "produce"
+  },
+  {
+    "term": "oopah",
+    "category": "dish"
+  },
+  {
     "term": "orange",
+    "category": "produce"
+  },
+  {
+    "term": "orange juice",
+    "category": "produce"
+  },
+  {
+    "term": "orange peel",
+    "category": "produce"
+  },
+  {
+    "term": "orange-grapefruit juice",
+    "category": "produce"
+  },
+  {
+    "term": "oranges",
     "category": "produce"
   },
   {
@@ -3024,12 +4420,24 @@
     "category": "grain"
   },
   {
+    "term": "oscar mayer",
+    "category": "meat"
+  },
+  {
+    "term": "ostrich",
+    "category": "meat"
+  },
+  {
     "term": "other",
     "category": "pantry"
   },
   {
     "term": "ouzo",
     "category": "pantry"
+  },
+  {
+    "term": "owl",
+    "category": "dish"
   },
   {
     "term": "oxtail",
@@ -3044,8 +4452,20 @@
     "category": "pantry"
   },
   {
+    "term": "pan dulce",
+    "category": "dish"
+  },
+  {
     "term": "pancake",
     "category": "pantry"
+  },
+  {
+    "term": "pancakes",
+    "category": "dish"
+  },
+  {
+    "term": "pancakes plain",
+    "category": "dish"
   },
   {
     "term": "pancetta",
@@ -3092,6 +4512,14 @@
     "category": "pantry"
   },
   {
+    "term": "papaya nectar",
+    "category": "produce"
+  },
+  {
+    "term": "papayas",
+    "category": "produce"
+  },
+  {
     "term": "pappadam",
     "category": "pantry"
   },
@@ -3106,6 +4534,10 @@
   {
     "term": "paratha",
     "category": "pantry"
+  },
+  {
+    "term": "parmesan cheese topping",
+    "category": "dairy"
   },
   {
     "term": "parmigiana-reggiano",
@@ -3124,6 +4556,10 @@
     "category": "produce"
   },
   {
+    "term": "parsnips",
+    "category": "produce"
+  },
+  {
     "term": "pasilla",
     "category": "pantry"
   },
@@ -3132,8 +4568,20 @@
     "category": "pantry"
   },
   {
+    "term": "passion-fruit",
+    "category": "produce"
+  },
+  {
+    "term": "passion-fruit juice",
+    "category": "produce"
+  },
+  {
     "term": "pasta",
     "category": "grain"
+  },
+  {
+    "term": "pasta mix",
+    "category": "dish"
   },
   {
     "term": "pasti",
@@ -3144,8 +4592,16 @@
     "category": "pantry"
   },
   {
+    "term": "pastrami",
+    "category": "meat"
+  },
+  {
     "term": "pastry",
     "category": "pantry"
+  },
+  {
+    "term": "pate",
+    "category": "meat"
   },
   {
     "term": "pati",
@@ -3160,8 +4616,32 @@
     "category": "sweet"
   },
   {
+    "term": "peach nectar",
+    "category": "produce"
+  },
+  {
+    "term": "peaches",
+    "category": "produce"
+  },
+  {
     "term": "peanut",
     "category": "pantry"
+  },
+  {
+    "term": "peanut butter",
+    "category": "produce"
+  },
+  {
+    "term": "peanut flour",
+    "category": "produce"
+  },
+  {
+    "term": "peanut spread",
+    "category": "produce"
+  },
+  {
+    "term": "peanuts",
+    "category": "produce"
   },
   {
     "term": "peapod",
@@ -3170,6 +4650,18 @@
   {
     "term": "pear",
     "category": "sweet"
+  },
+  {
+    "term": "pear nectar",
+    "category": "produce"
+  },
+  {
+    "term": "pears",
+    "category": "produce"
+  },
+  {
+    "term": "peas",
+    "category": "produce"
   },
   {
     "term": "pecan",
@@ -3182,6 +4674,10 @@
   {
     "term": "penne",
     "category": "grain"
+  },
+  {
+    "term": "pepeao",
+    "category": "produce"
   },
   {
     "term": "peperoncini",
@@ -3208,6 +4704,14 @@
     "category": "produce"
   },
   {
+    "term": "peppered loaf",
+    "category": "meat"
+  },
+  {
+    "term": "pepperidge farm",
+    "category": "dish"
+  },
+  {
     "term": "peppermint",
     "category": "pantry"
   },
@@ -3222,6 +4726,10 @@
   {
     "term": "pepperoni",
     "category": "pantry"
+  },
+  {
+    "term": "peppers",
+    "category": "produce"
   },
   {
     "term": "perciatelli",
@@ -3240,6 +4748,10 @@
     "category": "pantry"
   },
   {
+    "term": "persimmons",
+    "category": "produce"
+  },
+  {
     "term": "pesto",
     "category": "condiment"
   },
@@ -3252,6 +4764,10 @@
     "category": "grain"
   },
   {
+    "term": "phyllo dough",
+    "category": "dish"
+  },
+  {
     "term": "picholine",
     "category": "pantry"
   },
@@ -3260,8 +4776,28 @@
     "category": "condiment"
   },
   {
+    "term": "pickle relish",
+    "category": "produce"
+  },
+  {
+    "term": "pickles",
+    "category": "produce"
+  },
+  {
+    "term": "picnic loaf",
+    "category": "meat"
+  },
+  {
     "term": "pie",
     "category": "pantry"
+  },
+  {
+    "term": "pie crust",
+    "category": "dish"
+  },
+  {
+    "term": "pie fillings",
+    "category": "sweet"
   },
   {
     "term": "piecrust",
@@ -3276,12 +4812,32 @@
     "category": "pantry"
   },
   {
+    "term": "pigeon peas",
+    "category": "produce"
+  },
+  {
+    "term": "pigeonpeas",
+    "category": "produce"
+  },
+  {
     "term": "pignoli",
     "category": "pantry"
   },
   {
     "term": "pike",
     "category": "pantry"
+  },
+  {
+    "term": "piki bread",
+    "category": "dish"
+  },
+  {
+    "term": "pillsbury",
+    "category": "dish"
+  },
+  {
+    "term": "pillsbury grands",
+    "category": "dish"
   },
   {
     "term": "piloncillo",
@@ -3304,8 +4860,16 @@
     "category": "sweet"
   },
   {
+    "term": "pineapple juice",
+    "category": "produce"
+  },
+  {
     "term": "pinenut",
     "category": "produce"
+  },
+  {
+    "term": "pinon nuts",
+    "category": "dish"
   },
   {
     "term": "pisco",
@@ -3324,7 +4888,19 @@
     "category": "pantry"
   },
   {
+    "term": "pitanga",
+    "category": "produce"
+  },
+  {
     "term": "pizza",
+    "category": "dish"
+  },
+  {
+    "term": "pizza hut",
+    "category": "dish"
+  },
+  {
+    "term": "pizza rolls",
     "category": "dish"
   },
   {
@@ -3332,8 +4908,16 @@
     "category": "produce"
   },
   {
+    "term": "plantains",
+    "category": "produce"
+  },
+  {
     "term": "plum",
     "category": "pantry"
+  },
+  {
+    "term": "plums",
+    "category": "produce"
   },
   {
     "term": "poblano",
@@ -3348,8 +4932,16 @@
     "category": "pantry"
   },
   {
+    "term": "pokeberry shoots",
+    "category": "produce"
+  },
+  {
     "term": "polenta",
     "category": "grain"
+  },
+  {
+    "term": "polish sausage",
+    "category": "meat"
   },
   {
     "term": "pollock",
@@ -3358,6 +4950,14 @@
   {
     "term": "pomegranate",
     "category": "pantry"
+  },
+  {
+    "term": "pomegranate juice",
+    "category": "produce"
+  },
+  {
+    "term": "pomegranates",
+    "category": "produce"
   },
   {
     "term": "pomelo",
@@ -3376,6 +4976,14 @@
     "category": "pantry"
   },
   {
+    "term": "popeyes",
+    "category": "dish"
+  },
+  {
+    "term": "popovers",
+    "category": "dish"
+  },
+  {
     "term": "poppadom",
     "category": "pantry"
   },
@@ -3389,6 +4997,14 @@
   },
   {
     "term": "pork",
+    "category": "meat"
+  },
+  {
+    "term": "pork loin",
+    "category": "meat"
+  },
+  {
+    "term": "pork sausage",
     "category": "meat"
   },
   {
@@ -3408,6 +5024,38 @@
     "category": "produce"
   },
   {
+    "term": "potato chips",
+    "category": "sweet"
+  },
+  {
+    "term": "potato flour",
+    "category": "produce"
+  },
+  {
+    "term": "potato pancakes",
+    "category": "produce"
+  },
+  {
+    "term": "potato puffs",
+    "category": "produce"
+  },
+  {
+    "term": "potato salad",
+    "category": "produce"
+  },
+  {
+    "term": "potato soup",
+    "category": "dish"
+  },
+  {
+    "term": "potato wedges",
+    "category": "produce"
+  },
+  {
+    "term": "potatoes",
+    "category": "produce"
+  },
+  {
     "term": "poultry",
     "category": "pantry"
   },
@@ -3424,6 +5072,10 @@
     "category": "pantry"
   },
   {
+    "term": "prairie turnips",
+    "category": "dish"
+  },
+  {
     "term": "praline",
     "category": "pantry"
   },
@@ -3434,6 +5086,14 @@
   {
     "term": "preserve",
     "category": "pantry"
+  },
+  {
+    "term": "pretzels",
+    "category": "sweet"
+  },
+  {
+    "term": "prickly pears",
+    "category": "produce"
   },
   {
     "term": "prosciutto",
@@ -3448,12 +5108,36 @@
     "category": "pantry"
   },
   {
+    "term": "protein supplement",
+    "category": "dairy"
+  },
+  {
     "term": "prune",
     "category": "pantry"
   },
   {
+    "term": "prune juice",
+    "category": "produce"
+  },
+  {
+    "term": "prune puree",
+    "category": "produce"
+  },
+  {
+    "term": "prunes",
+    "category": "produce"
+  },
+  {
     "term": "pudding",
     "category": "pantry"
+  },
+  {
+    "term": "puddings",
+    "category": "sweet"
+  },
+  {
+    "term": "puff pastry",
+    "category": "dish"
   },
   {
     "term": "pummelo",
@@ -3468,12 +5152,32 @@
     "category": "pantry"
   },
   {
+    "term": "pumpkin flowers",
+    "category": "produce"
+  },
+  {
+    "term": "pumpkin leaves",
+    "category": "produce"
+  },
+  {
+    "term": "pumpkin pie mix",
+    "category": "produce"
+  },
+  {
+    "term": "purslane",
+    "category": "produce"
+  },
+  {
     "term": "quail",
     "category": "pantry"
   },
   {
     "term": "quince",
     "category": "pantry"
+  },
+  {
+    "term": "quinces",
+    "category": "produce"
   },
   {
     "term": "quinoa",
@@ -3496,11 +5200,23 @@
     "category": "produce"
   },
   {
+    "term": "radish seeds",
+    "category": "produce"
+  },
+  {
+    "term": "radishes",
+    "category": "produce"
+  },
+  {
     "term": "ragu",
     "category": "pantry"
   },
   {
     "term": "raisin",
+    "category": "produce"
+  },
+  {
+    "term": "raisins",
     "category": "produce"
   },
   {
@@ -3520,6 +5236,10 @@
     "category": "pantry"
   },
   {
+    "term": "rambutan",
+    "category": "produce"
+  },
+  {
     "term": "ramen",
     "category": "dish"
   },
@@ -3532,7 +5252,15 @@
     "category": "pantry"
   },
   {
+    "term": "raspberries",
+    "category": "produce"
+  },
+  {
     "term": "raspberry",
+    "category": "produce"
+  },
+  {
+    "term": "raspberry juice concentrate",
     "category": "produce"
   },
   {
@@ -3556,6 +5284,10 @@
     "category": "pantry"
   },
   {
+    "term": "refried beans",
+    "category": "produce"
+  },
+  {
     "term": "relish",
     "category": "pantry"
   },
@@ -3566,6 +5298,10 @@
   {
     "term": "rennet",
     "category": "pantry"
+  },
+  {
+    "term": "rennin",
+    "category": "sweet"
   },
   {
     "term": "reposado",
@@ -3590,6 +5326,34 @@
   {
     "term": "rice",
     "category": "grain"
+  },
+  {
+    "term": "rice bran",
+    "category": "grain"
+  },
+  {
+    "term": "rice cake",
+    "category": "sweet"
+  },
+  {
+    "term": "rice crackers",
+    "category": "sweet"
+  },
+  {
+    "term": "rice flour",
+    "category": "grain"
+  },
+  {
+    "term": "rice mix",
+    "category": "dish"
+  },
+  {
+    "term": "rice noodles",
+    "category": "grain"
+  },
+  {
+    "term": "rice-a-roni",
+    "category": "dish"
   },
   {
     "term": "ricotta",
@@ -3620,6 +5384,14 @@
     "category": "pantry"
   },
   {
+    "term": "roast beef",
+    "category": "meat"
+  },
+  {
+    "term": "roast beef spread",
+    "category": "meat"
+  },
+  {
     "term": "robiola",
     "category": "pantry"
   },
@@ -3636,6 +5408,10 @@
     "category": "grain"
   },
   {
+    "term": "rolls",
+    "category": "dish"
+  },
+  {
     "term": "romana",
     "category": "pantry"
   },
@@ -3646,6 +5422,18 @@
   {
     "term": "roquefort",
     "category": "pantry"
+  },
+  {
+    "term": "rose hips",
+    "category": "dish"
+  },
+  {
+    "term": "rose-apples",
+    "category": "produce"
+  },
+  {
+    "term": "roselle",
+    "category": "produce"
   },
   {
     "term": "rosemary",
@@ -3680,8 +5468,20 @@
     "category": "pantry"
   },
   {
+    "term": "rowal",
+    "category": "produce"
+  },
+  {
     "term": "rub",
     "category": "pantry"
+  },
+  {
+    "term": "rudi s",
+    "category": "dish"
+  },
+  {
+    "term": "ruffed grouse",
+    "category": "meat"
   },
   {
     "term": "rum",
@@ -3700,8 +5500,20 @@
     "category": "produce"
   },
   {
+    "term": "rutabagas",
+    "category": "produce"
+  },
+  {
     "term": "rye",
     "category": "pantry"
+  },
+  {
+    "term": "rye flour",
+    "category": "grain"
+  },
+  {
+    "term": "rye grain",
+    "category": "grain"
   },
   {
     "term": "saba",
@@ -3724,6 +5536,10 @@
     "category": "herb"
   },
   {
+    "term": "sage valley",
+    "category": "dish"
+  },
+  {
     "term": "sago",
     "category": "pantry"
   },
@@ -3740,12 +5556,24 @@
     "category": "dish"
   },
   {
+    "term": "salad dressing",
+    "category": "pantry"
+  },
+  {
     "term": "salami",
     "category": "pantry"
   },
   {
     "term": "salmon",
     "category": "pantry"
+  },
+  {
+    "term": "salmon nuggets",
+    "category": "seafood"
+  },
+  {
+    "term": "salmonberries",
+    "category": "dish"
   },
   {
     "term": "salsa",
@@ -3780,6 +5608,10 @@
     "category": "dish"
   },
   {
+    "term": "sandwich spread",
+    "category": "produce"
+  },
+  {
     "term": "sangiovese",
     "category": "pantry"
   },
@@ -3790,6 +5622,14 @@
   {
     "term": "sansho",
     "category": "pantry"
+  },
+  {
+    "term": "sapodilla",
+    "category": "produce"
+  },
+  {
+    "term": "sapote",
+    "category": "produce"
   },
   {
     "term": "sardine",
@@ -3836,12 +5676,24 @@
     "category": "pantry"
   },
   {
+    "term": "schar",
+    "category": "dish"
+  },
+  {
+    "term": "schiff",
+    "category": "sweet"
+  },
+  {
     "term": "schmaltz",
     "category": "pantry"
   },
   {
     "term": "schnapp",
     "category": "pantry"
+  },
+  {
+    "term": "school lunch",
+    "category": "dish"
   },
   {
     "term": "scone",
@@ -3852,15 +5704,35 @@
     "category": "pantry"
   },
   {
+    "term": "scrapple",
+    "category": "meat"
+  },
+  {
     "term": "scrod",
     "category": "pantry"
+  },
+  {
+    "term": "sea cucumber",
+    "category": "dish"
+  },
+  {
+    "term": "sea lion",
+    "category": "dish"
   },
   {
     "term": "seafood",
     "category": "pantry"
   },
   {
+    "term": "seal",
+    "category": "dish"
+  },
+  {
     "term": "seasoning",
+    "category": "spice"
+  },
+  {
+    "term": "seasoning mix",
     "category": "spice"
   },
   {
@@ -3870,6 +5742,10 @@
   {
     "term": "seed",
     "category": "pantry"
+  },
+  {
+    "term": "seeds",
+    "category": "produce"
   },
   {
     "term": "seitan",
@@ -3892,7 +5768,19 @@
     "category": "pantry"
   },
   {
+    "term": "sesbania flower",
+    "category": "produce"
+  },
+  {
+    "term": "shake",
+    "category": "beverage"
+  },
+  {
     "term": "shallot",
+    "category": "produce"
+  },
+  {
+    "term": "shallots",
     "category": "produce"
   },
   {
@@ -3964,6 +5852,26 @@
     "category": "pantry"
   },
   {
+    "term": "shortening bread",
+    "category": "pantry"
+  },
+  {
+    "term": "shortening cake mix",
+    "category": "pantry"
+  },
+  {
+    "term": "shortening confectionery",
+    "category": "pantry"
+  },
+  {
+    "term": "shortening frying",
+    "category": "pantry"
+  },
+  {
+    "term": "shortening industrial",
+    "category": "pantry"
+  },
+  {
     "term": "shoyu",
     "category": "pantry"
   },
@@ -3974,6 +5882,66 @@
   {
     "term": "shungiku",
     "category": "pantry"
+  },
+  {
+    "term": "silk chai",
+    "category": "produce"
+  },
+  {
+    "term": "silk chocolate",
+    "category": "produce"
+  },
+  {
+    "term": "silk coffee",
+    "category": "produce"
+  },
+  {
+    "term": "silk hazelnut creamer",
+    "category": "produce"
+  },
+  {
+    "term": "silk light chocolate",
+    "category": "produce"
+  },
+  {
+    "term": "silk light plain",
+    "category": "produce"
+  },
+  {
+    "term": "silk light vanilla",
+    "category": "produce"
+  },
+  {
+    "term": "silk mocha",
+    "category": "produce"
+  },
+  {
+    "term": "silk nog",
+    "category": "produce"
+  },
+  {
+    "term": "silk original creamer",
+    "category": "produce"
+  },
+  {
+    "term": "silk plain",
+    "category": "produce"
+  },
+  {
+    "term": "silk plus fiber",
+    "category": "produce"
+  },
+  {
+    "term": "silk unsweetened",
+    "category": "produce"
+  },
+  {
+    "term": "silk vanilla",
+    "category": "produce"
+  },
+  {
+    "term": "silk very vanilla",
+    "category": "produce"
   },
   {
     "term": "silver",
@@ -3992,8 +5960,20 @@
     "category": "pantry"
   },
   {
+    "term": "smart soup",
+    "category": "dish"
+  },
+  {
+    "term": "smelt",
+    "category": "dish"
+  },
+  {
     "term": "snack",
     "category": "pantry"
+  },
+  {
+    "term": "snacks",
+    "category": "sweet"
   },
   {
     "term": "snail",
@@ -4048,12 +6028,32 @@
     "category": "grain"
   },
   {
+    "term": "sorghum flour",
+    "category": "grain"
+  },
+  {
+    "term": "sorghum grain",
+    "category": "grain"
+  },
+  {
     "term": "sorrel",
     "category": "pantry"
   },
   {
     "term": "soup",
     "category": "pantry"
+  },
+  {
+    "term": "sour cream",
+    "category": "dairy"
+  },
+  {
+    "term": "sour dressing",
+    "category": "dairy"
+  },
+  {
+    "term": "sourdock",
+    "category": "dish"
   },
   {
     "term": "sourdough",
@@ -4068,6 +6068,38 @@
     "category": "pantry"
   },
   {
+    "term": "soy flour",
+    "category": "produce"
+  },
+  {
+    "term": "soy meal",
+    "category": "produce"
+  },
+  {
+    "term": "soy protein concentrate",
+    "category": "produce"
+  },
+  {
+    "term": "soy protein isolate",
+    "category": "produce"
+  },
+  {
+    "term": "soy sauce",
+    "category": "produce"
+  },
+  {
+    "term": "soybean",
+    "category": "produce"
+  },
+  {
+    "term": "soybeans",
+    "category": "produce"
+  },
+  {
+    "term": "soymilk",
+    "category": "produce"
+  },
+  {
     "term": "spaghetti",
     "category": "grain"
   },
@@ -4078,6 +6110,10 @@
   {
     "term": "spam",
     "category": "pantry"
+  },
+  {
+    "term": "spanish rice mix",
+    "category": "dish"
   },
   {
     "term": "sparerib",
@@ -4100,12 +6136,24 @@
     "category": "spice"
   },
   {
+    "term": "spices",
+    "category": "spice"
+  },
+  {
     "term": "spinach",
+    "category": "produce"
+  },
+  {
+    "term": "spinach souffle",
     "category": "produce"
   },
   {
     "term": "splenda",
     "category": "pantry"
+  },
+  {
+    "term": "split pea soup",
+    "category": "dish"
   },
   {
     "term": "sponge",
@@ -4136,6 +6184,10 @@
     "category": "seafood"
   },
   {
+    "term": "squirrel",
+    "category": "dish"
+  },
+  {
     "term": "squirt",
     "category": "pantry"
   },
@@ -4156,6 +6208,10 @@
     "category": "pantry"
   },
   {
+    "term": "steelhead trout",
+    "category": "dish"
+  },
+  {
     "term": "stellette",
     "category": "pantry"
   },
@@ -4172,6 +6228,10 @@
     "category": "pantry"
   },
   {
+    "term": "stinging nettles",
+    "category": "dish"
+  },
+  {
     "term": "stock",
     "category": "pantry"
   },
@@ -4184,12 +6244,24 @@
     "category": "pantry"
   },
   {
+    "term": "strawberries",
+    "category": "produce"
+  },
+  {
     "term": "strawberry",
     "category": "sweet"
   },
   {
+    "term": "strawberry-flavor beverage mix",
+    "category": "beverage"
+  },
+  {
     "term": "strozzapreti",
     "category": "pantry"
+  },
+  {
+    "term": "strudel",
+    "category": "dish"
   },
   {
     "term": "stuffing",
@@ -4200,8 +6272,16 @@
     "category": "pantry"
   },
   {
+    "term": "subway",
+    "category": "dish"
+  },
+  {
     "term": "sucanat",
     "category": "pantry"
+  },
+  {
+    "term": "succotash",
+    "category": "produce"
   },
   {
     "term": "suet",
@@ -4212,8 +6292,16 @@
     "category": "sweet"
   },
   {
+    "term": "sugar-apples",
+    "category": "produce"
+  },
+  {
     "term": "sugarcane",
     "category": "pantry"
+  },
+  {
+    "term": "sugars",
+    "category": "sweet"
   },
   {
     "term": "sultana",
@@ -4236,6 +6324,26 @@
     "category": "pantry"
   },
   {
+    "term": "sweet potato",
+    "category": "produce"
+  },
+  {
+    "term": "sweet potato leaves",
+    "category": "produce"
+  },
+  {
+    "term": "sweet potato puffs",
+    "category": "produce"
+  },
+  {
+    "term": "sweet potatoes",
+    "category": "produce"
+  },
+  {
+    "term": "sweet rolls",
+    "category": "dish"
+  },
+  {
     "term": "sweetbread",
     "category": "pantry"
   },
@@ -4244,8 +6352,16 @@
     "category": "pantry"
   },
   {
+    "term": "sweeteners",
+    "category": "sweet"
+  },
+  {
     "term": "swis",
     "category": "pantry"
+  },
+  {
+    "term": "swisswurst",
+    "category": "meat"
   },
   {
     "term": "swordfish",
@@ -4256,7 +6372,19 @@
     "category": "pantry"
   },
   {
+    "term": "syrups",
+    "category": "sweet"
+  },
+  {
     "term": "taco",
+    "category": "dish"
+  },
+  {
+    "term": "taco bell",
+    "category": "dish"
+  },
+  {
+    "term": "taco shells",
     "category": "dish"
   },
   {
@@ -4284,8 +6412,20 @@
     "category": "pantry"
   },
   {
+    "term": "tamales",
+    "category": "dish"
+  },
+  {
     "term": "tamarind",
     "category": "pantry"
+  },
+  {
+    "term": "tamarind nectar",
+    "category": "produce"
+  },
+  {
+    "term": "tamarinds",
+    "category": "produce"
   },
   {
     "term": "tangelo",
@@ -4296,6 +6436,14 @@
     "category": "pantry"
   },
   {
+    "term": "tangerine juice",
+    "category": "produce"
+  },
+  {
+    "term": "tangerines",
+    "category": "produce"
+  },
+  {
     "term": "tapenade",
     "category": "pantry"
   },
@@ -4304,12 +6452,24 @@
     "category": "pantry"
   },
   {
+    "term": "taquitos",
+    "category": "dish"
+  },
+  {
     "term": "tarama",
     "category": "pantry"
   },
   {
     "term": "taro",
     "category": "pantry"
+  },
+  {
+    "term": "taro leaves",
+    "category": "produce"
+  },
+  {
+    "term": "taro shoots",
+    "category": "produce"
   },
   {
     "term": "tarragon",
@@ -4348,6 +6508,10 @@
     "category": "pantry"
   },
   {
+    "term": "tennis bread",
+    "category": "dish"
+  },
+  {
     "term": "tentacle",
     "category": "pantry"
   },
@@ -4358,6 +6522,10 @@
   {
     "term": "thickener",
     "category": "pantry"
+  },
+  {
+    "term": "thuringer",
+    "category": "meat"
   },
   {
     "term": "thyme",
@@ -4372,12 +6540,28 @@
     "category": "pantry"
   },
   {
+    "term": "toaster pastries",
+    "category": "dish"
+  },
+  {
     "term": "tobiko",
+    "category": "pantry"
+  },
+  {
+    "term": "toddler drink",
+    "category": "pantry"
+  },
+  {
+    "term": "toddler formula",
     "category": "pantry"
   },
   {
     "term": "tofu",
     "category": "pantry"
+  },
+  {
+    "term": "tofu yogurt",
+    "category": "produce"
   },
   {
     "term": "togarashi",
@@ -4388,7 +6572,27 @@
     "category": "produce"
   },
   {
+    "term": "tomatillos",
+    "category": "produce"
+  },
+  {
     "term": "tomato",
+    "category": "produce"
+  },
+  {
+    "term": "tomato juice",
+    "category": "produce"
+  },
+  {
+    "term": "tomato powder",
+    "category": "produce"
+  },
+  {
+    "term": "tomato sauce",
+    "category": "produce"
+  },
+  {
+    "term": "tomatoes",
     "category": "produce"
   },
   {
@@ -4398,6 +6602,10 @@
   {
     "term": "topping",
     "category": "pantry"
+  },
+  {
+    "term": "toppings",
+    "category": "sweet"
   },
   {
     "term": "tortellini",
@@ -4412,8 +6620,20 @@
     "category": "pantry"
   },
   {
+    "term": "tortilla chips",
+    "category": "sweet"
+  },
+  {
+    "term": "tortillas",
+    "category": "dish"
+  },
+  {
     "term": "tostada",
     "category": "pantry"
+  },
+  {
+    "term": "tostada shells",
+    "category": "dish"
   },
   {
     "term": "tostito",
@@ -4422,6 +6642,10 @@
   {
     "term": "treacle",
     "category": "pantry"
+  },
+  {
+    "term": "tree fern",
+    "category": "produce"
   },
   {
     "term": "treviso",
@@ -4434,6 +6658,14 @@
   {
     "term": "triscuit",
     "category": "pantry"
+  },
+  {
+    "term": "triticale",
+    "category": "grain"
+  },
+  {
+    "term": "triticale flour",
+    "category": "grain"
   },
   {
     "term": "trout",
@@ -4480,8 +6712,44 @@
     "category": "meat"
   },
   {
+    "term": "turkey breast",
+    "category": "meat"
+  },
+  {
+    "term": "turkey from whole",
+    "category": "meat"
+  },
+  {
+    "term": "turkey pot pie",
+    "category": "dish"
+  },
+  {
+    "term": "turkey roast",
+    "category": "meat"
+  },
+  {
+    "term": "turkey sticks",
+    "category": "meat"
+  },
+  {
+    "term": "turkey thigh",
+    "category": "meat"
+  },
+  {
     "term": "turnip",
     "category": "produce"
+  },
+  {
+    "term": "turnip greens",
+    "category": "produce"
+  },
+  {
+    "term": "turnips",
+    "category": "produce"
+  },
+  {
+    "term": "turnover",
+    "category": "dish"
   },
   {
     "term": "turtle",
@@ -4494,6 +6762,10 @@
   {
     "term": "tzatziki",
     "category": "pantry"
+  },
+  {
+    "term": "udi s",
+    "category": "dish"
   },
   {
     "term": "udon",
@@ -4520,8 +6792,16 @@
     "category": "pantry"
   },
   {
+    "term": "van s",
+    "category": "dish"
+  },
+  {
     "term": "vanilla",
     "category": "pantry"
+  },
+  {
+    "term": "vanilla extract",
+    "category": "spice"
   },
   {
     "term": "veal",
@@ -4529,6 +6809,30 @@
   },
   {
     "term": "vegetable",
+    "category": "produce"
+  },
+  {
+    "term": "vegetable juice",
+    "category": "produce"
+  },
+  {
+    "term": "vegetable juice cocktail",
+    "category": "produce"
+  },
+  {
+    "term": "vegetable oil",
+    "category": "pantry"
+  },
+  {
+    "term": "vegetable oil-butter spread",
+    "category": "pantry"
+  },
+  {
+    "term": "vegetables",
+    "category": "produce"
+  },
+  {
+    "term": "vegetarian fillets",
     "category": "produce"
   },
   {
@@ -4572,8 +6876,28 @@
     "category": "condiment"
   },
   {
+    "term": "vinespinach",
+    "category": "produce"
+  },
+  {
     "term": "violet",
     "category": "pantry"
+  },
+  {
+    "term": "vital wheat gluten",
+    "category": "grain"
+  },
+  {
+    "term": "vitasoy usa",
+    "category": "produce"
+  },
+  {
+    "term": "vitasoy usa azumaya",
+    "category": "produce"
+  },
+  {
+    "term": "vitasoy usa nasoya",
+    "category": "produce"
   },
   {
     "term": "vodka",
@@ -4588,12 +6912,20 @@
     "category": "pantry"
   },
   {
+    "term": "waffles",
+    "category": "dish"
+  },
+  {
     "term": "wakame",
     "category": "pantry"
   },
   {
     "term": "walnut",
     "category": "pantry"
+  },
+  {
+    "term": "walrus",
+    "category": "dish"
   },
   {
     "term": "wasabe",
@@ -4608,6 +6940,14 @@
     "category": "beverage"
   },
   {
+    "term": "water convolvulus",
+    "category": "produce"
+  },
+  {
+    "term": "waterchestnuts",
+    "category": "produce"
+  },
+  {
     "term": "watercress",
     "category": "produce"
   },
@@ -4616,11 +6956,43 @@
     "category": "pantry"
   },
   {
+    "term": "waxgourd",
+    "category": "produce"
+  },
+  {
+    "term": "wend ys",
+    "category": "dish"
+  },
+  {
+    "term": "wendy s",
+    "category": "dish"
+  },
+  {
     "term": "wensleydale",
     "category": "pantry"
   },
   {
+    "term": "whale",
+    "category": "dish"
+  },
+  {
     "term": "wheat",
+    "category": "grain"
+  },
+  {
+    "term": "wheat bran",
+    "category": "grain"
+  },
+  {
+    "term": "wheat flour",
+    "category": "grain"
+  },
+  {
+    "term": "wheat flours",
+    "category": "grain"
+  },
+  {
+    "term": "wheat germ",
     "category": "grain"
   },
   {
@@ -4636,7 +7008,19 @@
     "category": "pantry"
   },
   {
+    "term": "whipped cream substitute",
+    "category": "dairy"
+  },
+  {
+    "term": "whipped topping",
+    "category": "dairy"
+  },
+  {
     "term": "whiskey",
+    "category": "beverage"
+  },
+  {
+    "term": "whiskey sour mix",
     "category": "beverage"
   },
   {
@@ -4648,6 +7032,14 @@
     "category": "pantry"
   },
   {
+    "term": "wild rice",
+    "category": "grain"
+  },
+  {
+    "term": "willow",
+    "category": "dish"
+  },
+  {
     "term": "wine",
     "category": "beverage"
   },
@@ -4656,16 +7048,44 @@
     "category": "pantry"
   },
   {
+    "term": "winged bean",
+    "category": "produce"
+  },
+  {
+    "term": "winged bean leaves",
+    "category": "produce"
+  },
+  {
+    "term": "winged bean tuber",
+    "category": "produce"
+  },
+  {
+    "term": "winged beans",
+    "category": "produce"
+  },
+  {
     "term": "wish-bone",
     "category": "pantry"
+  },
+  {
+    "term": "wocas",
+    "category": "dish"
   },
   {
     "term": "wondra",
     "category": "pantry"
   },
   {
+    "term": "wonton wrappers",
+    "category": "dish"
+  },
+  {
     "term": "xuxu",
     "category": "pantry"
+  },
+  {
+    "term": "yachtwurst",
+    "category": "meat"
   },
   {
     "term": "yaki-nori",
@@ -4676,8 +7096,28 @@
     "category": "produce"
   },
   {
+    "term": "yambean",
+    "category": "produce"
+  },
+  {
+    "term": "yardlong bean",
+    "category": "produce"
+  },
+  {
+    "term": "yardlong beans",
+    "category": "produce"
+  },
+  {
+    "term": "yautia",
+    "category": "produce"
+  },
+  {
     "term": "yeast",
     "category": "pantry"
+  },
+  {
+    "term": "yeast extract spread",
+    "category": "produce"
   },
   {
     "term": "yellowfin",
@@ -4690,6 +7130,18 @@
   {
     "term": "yoghurt",
     "category": "dairy"
+  },
+  {
+    "term": "yogurt",
+    "category": "dairy"
+  },
+  {
+    "term": "yogurt parfait",
+    "category": "dish"
+  },
+  {
+    "term": "yokan",
+    "category": "produce"
   },
   {
     "term": "yolk",
@@ -4734,5 +7186,9 @@
   {
     "term": "zucchini",
     "category": "produce"
+  },
+  {
+    "term": "zwieback",
+    "category": "pantry"
   }
 ]
