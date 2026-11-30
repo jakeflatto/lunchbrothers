@@ -1,4 +1,4 @@
-import { Box, Divider, Typography } from '@mui/material';
+import { Box, CircularProgress, Divider, Typography } from '@mui/material';
 import PunSection from './PunSection.jsx';
 import RhymeStatus from './RhymeStatus.jsx';
 
@@ -11,6 +11,15 @@ export default function ResultsPanel({
   noResults,
   onRetry,
 }) {
+  if (loading) {
+    return (
+      <Box component="section" className="results-panel results-loading" aria-live="polite">
+        <CircularProgress size={36} aria-label="Loading pun results" />
+        <Typography className="loading-label">Finding tasty puns…</Typography>
+      </Box>
+    );
+  }
+
   return (
     <Box component="section" className="results-panel" aria-live="polite">
       <RhymeStatus bandName={bandName} rhymeError={rhymeError} onRetry={onRetry} />

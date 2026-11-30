@@ -103,6 +103,19 @@
   background: rgba(35, 40, 32, 0.94);
 }
 
+ .results-loading {
+  min-height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.loading-label {
+  color: #d9ded3;
+  font-weight: 700;
+}
+
 .status-alert {
   margin-bottom: 18px;
 }
