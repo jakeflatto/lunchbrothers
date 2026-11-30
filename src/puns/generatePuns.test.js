@@ -51,9 +51,9 @@ describe('pun generator', () => {
   it('requests rhyme groups for every word in a band name', async () => {
     const fetchMock = vi.fn(async (url) => ({
       ok: true,
-      json: async () => url.includes('dear')
-        ? [{ word: 'beer' }]
-        : [{ word: 'cheer' }],
+      json: async () => url.includes('word=dear')
+        ? ['beer']
+        : ['cheer'],
     }));
     vi.stubGlobal('fetch', fetchMock);
 

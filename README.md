@@ -38,14 +38,13 @@ npm run build
 npm run preview
 ```
 
-The Vite build targets `/lunchbrothers/` for the GitHub Pages project site. A project-site deployment under `/lunchbrothers/` would require setting `base: '/lunchbrothers/'` again.
+Rhyme searches use the `/api/rhyme` Vercel serverless function, which forwards requests to Datamuse without browser CORS restrictions. Deploy this repository to Vercel for both the React app and API proxy. Compound and suffix matches remain available if the proxy is unavailable.
 
-## GitHub Pages
-
-The repository includes `.github/workflows/deploy.yml`. Enable GitHub Pages with **GitHub Actions** in the `lunchbrothers/lunchbrothers.github.io` repository settings. Pushing to `master` runs tests, builds the app, and deploys `dist/`.
-
-For manual deployment:
+## Vercel deployment
 
 ```sh
-npm run deploy
+vercel
+vercel --prod
 ```
+
+Or connect the GitHub repository in the Vercel dashboard for automatic deployments.

@@ -1,21 +1,17 @@
-const DATAMUSE_URL = 'https://api.datamuse.com/words';
-
 import { singularize } from 'inflection';
 
 export const getRhymeWords = async (word) => {
   const singular = singularize(normalizeWord(word));
-  const url = `${DATAMUSE_URL}?max=1000&rel_rhy=${encodeURIComponent(singular)}`;
-  const response = await fetch(url);
 
-  if (!response.ok) throw new Error(`Datamuse returned ${response.status}`);
+  const proxyUrl = `/api/rhyme?word=${encodeURIComponent(singular)}`;
+  const proxyResponse = await fetch(proxyUrl);
 
-  const entries = await response.json();
-  if (!Array.isArray(entries)) throw new Error('Datamuse returned an invalid response');
+  if (proxyResponse.ok) {
+    const entries = await proxyResponse.json();
+    if (Array.isArray(entries)) return entries;
+  }
 
-  return entries
-    .filter((entry) => entry && typeof entry.word === 'string')
-    .map((entry) => entry.word.toLowerCase())
-    .filter(Boolean);
+  throw new Error('Rhyme proxy is unavailable');
 };
 
 const normalizeWord = (word) => word.toLowerCase().replace(/[^a-z]/g, '');

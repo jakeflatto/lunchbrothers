@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/api/rhyme", "destination": "/api/rhyme" }
+  ]
+}
