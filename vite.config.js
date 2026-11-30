@@ -2,8 +2,8 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 
-export default defineConfig(({ command }) => ({
-  base: '/',
+export default defineConfig(() => ({
+  base: '/lunchbrothers/',
   plugins: [
     react(),
     VitePWA({
@@ -15,8 +15,8 @@ export default defineConfig(({ command }) => ({
         description: 'Tasty food puns for your favorite band names.',
         theme_color: '#f6c453',
         background_color: '#171a16',
-        start_url: '/',
-        scope: '/',
+        start_url: '/lunchbrothers/',
+        scope: '/lunchbrothers/',
         display: 'standalone',
         icons: [{ src: 'favicon.ico', sizes: '64x64', type: 'image/x-icon' }],
       },

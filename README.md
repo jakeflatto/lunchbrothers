@@ -38,7 +38,7 @@ npm run build
 npm run preview
 ```
 
-The Vite build targets `/` for the `lunchbrothers.github.io` user/organization Pages site. A project-site deployment under `/lunchbrothers/` would require setting `base: '/lunchbrothers/'` again.
+The Vite build targets `/lunchbrothers/` for the GitHub Pages project site. A project-site deployment under `/lunchbrothers/` would require setting `base: '/lunchbrothers/'` again.
 
 ## GitHub Pages
 

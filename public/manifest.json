@@ -3,8 +3,8 @@
   "name": "Lunch Brothers",
   "description": "Tasty food puns for your favorite band names.",
   "icons": [{ "src": "favicon.ico", "sizes": "64x64", "type": "image/x-icon" }],
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "/lunchbrothers/",
+  "scope": "/lunchbrothers/",
   "display": "standalone",
   "theme_color": "#171a16",
   "background_color": "#171a16"
