@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { Container } from '@mui/material';
 import usePunSearch from './hooks/usePunSearch.js';
-import { generateCompoundPuns } from './puns/generatePuns.js';
 import punchSliderImage from './assets/punch_slider.jpg';
 import Hero from './components/Hero.jsx';
 import ResultsPanel from './components/ResultsPanel.jsx';
@@ -33,9 +32,7 @@ export default function App() {
     setLoading(true);
     setRhymeError('');
     setHomophonicPuns([]);
-
-    const compoundPuns = generateCompoundPuns(bandName);
-    setCompoundPuns(compoundPuns);
+    setCompoundPuns([]);
 
     const result = await usePunSearch(bandName);
     setHomophonicPuns(result.homophonicPuns);

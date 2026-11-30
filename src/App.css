@@ -104,7 +104,7 @@
 }
 
  .results-loading {
-  min-height: 180px;
+  min-height: clamp(240px, 32vh, 360px);
   display: flex;
   align-items: center;
   justify-content: center;

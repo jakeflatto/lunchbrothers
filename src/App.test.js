@@ -4,12 +4,29 @@ import userEvent from '@testing-library/user-event';
 import { describe, expect, it, vi } from 'vitest';
 import App from './App.jsx';
 import usePunSearch from './hooks/usePunSearch.js';
+import ResultsPanel from './components/ResultsPanel.jsx';
 
 vi.mock('./hooks/usePunSearch.js', () => ({
   default: vi.fn(),
 }));
 
 describe('Lunch Brothers app', () => {
+  it('shows only the full results loading state while searching', () => {
+    render(React.createElement(ResultsPanel, {
+      bandName: 'Arcade Fire',
+      homophonicPuns: [],
+      compoundPuns: ['Arcade Fire Roasted Salsa'],
+      loading: true,
+      rhymeError: '',
+      noResults: false,
+      onRetry: vi.fn(),
+    }));
+
+    expect(screen.getByRole('progressbar', { name: 'Loading pun results' })).toBeInTheDocument();
+    expect(screen.queryByText('Arcade Fire Roasted Salsa')).not.toBeInTheDocument();
+    expect(screen.queryByText('Homophonic puns')).not.toBeInTheDocument();
+    expect(screen.queryByText('Compound puns')).not.toBeInTheDocument();
+  });
   it('renders the search form and first-use state', () => {
     render(React.createElement(App));
     expect(screen.getByText('Bringing you the tastiest in musical puns.')).toBeInTheDocument();

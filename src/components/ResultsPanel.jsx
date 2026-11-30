@@ -1,4 +1,4 @@
-import { Box, CircularProgress, Divider, Typography } from '@mui/material';
+import { Box, CircularProgress, Typography } from '@mui/material';
 import PunSection from './PunSection.jsx';
 import RhymeStatus from './RhymeStatus.jsx';
 
@@ -28,8 +28,7 @@ export default function ResultsPanel({
         <Typography className="try-puns-copy">Try one of these tasty puns:</Typography>
       )}
 
-      <PunSection title="Homophonic puns" items={homophonicPuns} loading={loading} />
-      {loading && compoundPuns.length > 0 && <Divider className="result-divider" />}
+      <PunSection title="Homophonic puns" items={homophonicPuns} />
       <PunSection title="Compound puns" items={compoundPuns} />
 
       {noResults && (
