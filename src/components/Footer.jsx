@@ -22,8 +22,9 @@ export default function Footer() {
 
         <Typography component="p" className="footer-credit">
           Powered by{' '}
-          <a href="https://react.dev/" target="_blank" rel="noreferrer">React</a>{' '}
-          (<a href="https://vite.dev/" target="_blank" rel="noreferrer">Vite</a>) and{' '}
+          <a href="https://react.dev/" target="_blank" rel="noreferrer">React</a>{', '}
+          <a href="https://vite.dev/" target="_blank" rel="noreferrer">Vite</a>{', '}
+          <a href="https://vercel.com/" target="_blank" rel="noreferrer">Vercel</a>, and{' '}
           <a href="https://datamuse.com/api/" target="_blank" rel="noreferrer">Datamuse</a>
         </Typography>
       </Box>

@@ -19,7 +19,7 @@ export function SearchForm({ bandName, loading, onBandNameChange, onSubmit }) {
         <TextField
           id="band-name"
           label="Enter Your Favorite Band"
-          placeholder="Try Punch Brothers"
+          placeholder="Try 'Punch Brothers'"
           value={bandName}
           onChange={onBandNameChange}
           fullWidth

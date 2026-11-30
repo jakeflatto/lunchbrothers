@@ -79,6 +79,19 @@
   height: 56px;
   padding-inline: 22px !important;
   color: #171a16 !important;
+  background-color: #f6c453 !important;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.search-button:hover,
+.search-button:focus-visible {
+  background-color: #72a98f !important;
+  color: #171a16 !important;
+}
+
+.search-button:focus-visible {
+  outline: 2px solid #f7f4e8;
+  outline-offset: 3px;
 }
 
 .results-panel {
