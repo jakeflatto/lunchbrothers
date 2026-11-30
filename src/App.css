@@ -1,8 +1,8 @@
 .app-shell {
-  min-height: 100vh;
+  flex: 1 0 auto;
   background:
     linear-gradient(rgba(23, 26, 22, 0.78), rgba(23, 26, 22, 0.94)),
-    url('/punch_slider.jpg') center 28% / cover fixed;
+    var(--banner-image) center 28% / cover fixed;
 }
 
 .app-container {
@@ -154,12 +154,116 @@
   text-align: center;
 }
 
+.site-footer {
+  width: 100%;
+  flex-shrink: 0;
+  border-top: 1px solid rgba(246, 196, 83, 0.24);
+  color: #f7f4e8;
+  background-color: #232820;
+  background-image: none;
+}
+
+.footer-inner {
+  width: min(64rem, calc(100% - 48px));
+  min-height: 48px;
+  margin-inline: auto;
+  padding-block: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+}
+
+.footer-author {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.footer-copyright {
+  color: #d9ded3;
+  font-size: 0.85rem;
+}
+
+.social-links {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.social-link {
+  min-width: 24px !important;
+  width: 24px;
+  height: 24px;
+  padding: 0 !important;
+  color: #f6c453 !important;
+  border-radius: 50%;
+  transition: color 160ms ease, transform 160ms ease;
+}
+
+.social-link:hover,
+.social-link:focus-visible {
+  color: #72a98f !important;
+  transform: translateY(-2px);
+}
+
+.social-link:focus-visible,
+.footer-credit a:focus-visible {
+  outline: 2px solid #f6c453;
+  outline-offset: 3px;
+}
+
+.social-link svg {
+  width: 24px;
+  height: 24px;
+}
+
+.footer-credit {
+  margin: 0 !important;
+  color: #d9ded3;
+  font-size: 0.85rem;
+  font-family: Georgia, "Times New Roman", serif;
+  text-align: right;
+}
+
+.footer-credit a {
+  color: #f6c453;
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 160ms ease, opacity 160ms ease;
+}
+
+.footer-credit a:hover,
+.footer-credit a:focus-visible {
+  color: #72a98f;
+  opacity: 0.95;
+}
+
 .empty-state h6 {
   margin-bottom: 6px;
   color: #f3f5ef;
 }
 
 @media (max-width: 720px) {
+  .footer-inner {
+    width: calc(100% - 24px);
+    min-height: 72px;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .footer-author {
+    justify-content: center;
+  }
+
+  .footer-credit {
+    font-size: 0.9rem;
+    text-align: center;
+  }
+
   .app-container {
     width: calc(100% - 24px) !important;
     max-width: calc(100% - 24px) !important;

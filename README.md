@@ -38,11 +38,11 @@ npm run build
 npm run preview
 ```
 
-The Vite build targets `/lunchbrothers/` for a GitHub Pages project site.
+The Vite build targets `/` for the `lunchbrothers.github.io` user/organization Pages site. A project-site deployment under `/lunchbrothers/` would require setting `base: '/lunchbrothers/'` again.
 
 ## GitHub Pages
 
-The repository includes `.github/workflows/deploy.yml`. Enable GitHub Pages with **GitHub Actions** in repository settings. Pushing to `master` runs tests, builds the app, and deploys `dist/`.
+The repository includes `.github/workflows/deploy.yml`. Enable GitHub Pages with **GitHub Actions** in the `lunchbrothers/lunchbrothers.github.io` repository settings. Pushing to `master` runs tests, builds the app, and deploys `dist/`.
 
 For manual deployment:
 
